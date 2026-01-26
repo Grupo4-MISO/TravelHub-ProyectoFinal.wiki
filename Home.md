@@ -6,3 +6,6 @@
 
 ## Primera entrega
 - [Acta de compromisos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Acuerdos-de-equipo)
+- [Tablero de github](https://github.com/orgs/Grupo4-MISO/projects/1)
+- [Tablero en Jira](https://uniandes-team-vifrjygw.atlassian.net/jira/software/projects/TVH/boards/1)
+- [Vídeo primera semana](https://voicethread.com/myvoice/thread/32750982/185500396)
