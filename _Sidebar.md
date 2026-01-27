@@ -1,3 +1,3 @@
-#### Visión de Arquitectura
-* [Visión de Arquitectura](Visón-de-Arquitectura)
+#### Entrega II
+* [Entrega II](Entrega-II)
 ------------
