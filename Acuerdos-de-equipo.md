@@ -2,7 +2,7 @@
 
 A partir de la primera reunión de los integrantes del **Grupo 4**, se establecen los siguientes acuerdos, los cuales definen la forma de trabajo durante el desarrollo del proyecto final, así como los compromisos asumidos por todos los miembros del equipo con el fin de garantizar una ejecución organizada, colaborativa y eficiente.
 
-## Lídel del equipo
+## Líder del equipo
 - Se acuerda dejar como lider del equipo a [Daniel Andrade](https://github.com/andrade1403)
 
 ## Reuniones
