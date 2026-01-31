@@ -69,6 +69,3 @@ A continuación, se van a plantear los objetivos de negocio:
 |Desempeño (Performance)|Las consultas de búsqueda de hospedaje por ciudad, fecha y capacidad deben responder en menos de 800ms. Asimismo, el procesamiento de pagos debe completarse en menos de 2 segundos.|
 |Disponibilidad (Availability)|El sistema debe garantizar una disponibilidad del 99.95%. Se deben incluir mecanismos de auto-recuperación (self-healing) y despliegues sin tiempo de inactividad (Zero-downtime).|
 |Modificabilidad (Maintainability)|Cualquier cambio mayor en la lógica de negocio o actualización de módulos debe poder realizarse con un esfuerzo de entre 40 y 60 horas hombre, lo que exige un diseño altamente desacoplado.|
-|Interoperabilidad|El sistema debe sincronizarse en tiempo real con los sistemas PMS (Property Management Systems) de los 1,200 hoteles asociados, utilizando protocolos estándar como Webhooks y APIs REST.|
-|Seguridad|El manejo de datos de tarjetas de crédito debe cumplir estrictamente con el estándar PCI-DSS 3.2.1. Se requiere autenticación multi-factor (MFA) para el acceso al portal de hoteles.|
-|Facilidad de ser usado (Usability)|La plataforma debe ofrecer una experiencia consistente a través de tres frentes: Portal Web, Aplicación Móvil (iOS/Android) y Portal de Hoteles, adaptándose a las necesidades de viajeros y administradores.|
