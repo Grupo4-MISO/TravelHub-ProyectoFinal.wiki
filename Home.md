@@ -14,4 +14,4 @@
 
 -------------
 ## Segunda entrega
-- [Hoja de trabajo]()
+- [Hoja de trabajo](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Hoja-de-trabajo)
