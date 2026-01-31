@@ -1,3 +1,7 @@
+# Backlog de arquitectura
+
+- [Enlace a backlog de arquitectura](https://uniandes-team-vifrjygw.atlassian.net/jira/software/projects/BA/boards/35/backlog)
+
 # Objetivos de negocio
 
 A continuación, se van a plantear los objetivos de negocio:
