@@ -35,3 +35,19 @@ Las insuficiencias en el rendimiento son:
 
 ## Esfuerzo estimado para construir la aplicación
 Estimamos un esfuerzo necesario de 384 horas-hombre que corresponde al tiempo disponible del equipo de 4 desarrolladores, durante 12 horas/semana para las 16 semanas de ejecución del proyecto.
+
+## Modelo de contexto
+
+![Arquitectura-Travelhub-Modelo de contexto](https://github.com/user-attachments/assets/5fe4894e-476f-4bee-88fe-f4fd48e3598d)
+
+## Modelo de dominio
+
+![Arquitectura-Travelhub-Modelo de dominio](https://github.com/user-attachments/assets/86672a68-8811-4f23-a61a-c2aea1049181)
+
+## Modelo de componentes
+
+![Arquitectura-Travelhub-Modelo de Componentes](https://github.com/user-attachments/assets/5fff92ee-6fd4-43e9-bfa5-043f079eab4c)
+
+## Modelo de despliegue
+
+![Arquitectura-Travelhub-Modelo de despliegue](https://github.com/user-attachments/assets/d0913159-a890-4b2b-aa1c-5c36209d15d6)
