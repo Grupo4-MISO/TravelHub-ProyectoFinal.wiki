@@ -14,6 +14,8 @@
 |---------|---------|
 |Información de todos los hospedajes disponibles para le usuario según sus filtros de búsqueda|Menos de 800ms (p95)|
 
+---
+
 - ID: EC002
 - Requisito de calidad: Desempeño
 - Version: 1
@@ -40,6 +42,8 @@
 |---------|---------|
 |El sistema se encuentra funcional y disponible, respondiendo dentro de los tiempos esperados|Mayor al 99.95% mensualmente|
 
+---
+
 - ID: EC004
 - Requisito de calidad: Disponibilidad
 - Version: 1
@@ -65,6 +69,8 @@
 |Respuesta|Medida de la respuesta|
 |---------|---------|
 |Código nuevo funcional en el repositorio central|Cobertura de pruebas mayor al 80%.|
+
+---
 
 - ID: EC006
 - Requisito de calidad: Facilidad de modificación
