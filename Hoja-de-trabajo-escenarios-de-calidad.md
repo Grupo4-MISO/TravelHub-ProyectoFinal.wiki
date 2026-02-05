@@ -51,3 +51,29 @@
 |Respuesta|Medida de la respuesta|
 |---------|---------|
 |El despliegue se realiza exitosamente sin generar indisponibilidad o interrupciones en el funcionamiento del código|0% de indisponibilidad del servicio desplegado en la ventana de despliegue.|
+
+## Facilidad de modificación
+
+- ID: EC005
+- Requisito de calidad: Facilidad de modificación
+- Version: 1
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|--------|--------|--------|--------|
+|Equipo de desarrollo|Se agrega o se realizan cambios en el código de alguno de los servicios|Sistema modificado|Operación normal de 100 usuarios concurrentes por país|
+
+|Respuesta|Medida de la respuesta|
+|---------|---------|
+|Código nuevo funcional en el repositorio central|Cobertura de pruebas mayor al 80%.|
+
+- ID: EC006
+- Requisito de calidad: Facilidad de modificación
+- Version: 1
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|--------|--------|--------|--------|
+|Equipo de desarrollo|Se agrega un nuevo canal de distribución (OTA)|Sistema de distribución|Operación normal de 100 usuarios concurrentes por país|
+
+|Respuesta|Medida de la respuesta|
+|---------|---------|
+|Nuevo canal de distribución disponible|Implementación realizada en menos de 60 horas, con un solo desarrollador.|
