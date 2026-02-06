@@ -12,7 +12,7 @@
 
 |Respuesta|Medida de la respuesta|
 |---------|---------|
-|Información de todos los hospedajes disponibles para le usuario según sus filtros de búsqueda|Menos de 800ms (p95)|
+|Información de todos los hospedajes disponibles para el usuario según sus filtros de búsqueda|Menos de 800ms (p95)|
 
 ---
 
