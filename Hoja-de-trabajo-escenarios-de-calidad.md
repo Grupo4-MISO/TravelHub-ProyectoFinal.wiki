@@ -54,7 +54,7 @@
 
 |Respuesta|Medida de la respuesta|
 |---------|---------|
-|El despliegue se realiza exitosamente sin generar indisponibilidad o interrupciones en el funcionamiento del código|0% de indisponibilidad del servicio desplegado en la ventana de despliegue.|
+|El despliegue se realiza exitosamente sin generar indisponibilidad o interrupciones en el funcionamiento del código|100% de disponibilidad del servicio desplegado en la ventana de despliegue.|
 
 ## Facilidad de modificación
 
