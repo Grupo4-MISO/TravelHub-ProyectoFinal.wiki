@@ -29,6 +29,13 @@
 | Elementos de arquitectura involucrados |  |
 | Esfuerzo estimado | Se estima un esfuerzo total de 16 horas-persona, incluyendo la configuración del sistema de monitoreo, definición de reglas de alerta, simulación de fallos y análisis de resultados. |
 
+## Vista funcional
+
+![Arquitectura-Travelhub-Vista funcional](https://github.com/user-attachments/assets/0f484014-d3fa-4190-898c-36bb512e6400)
+
+## Vista despliegue
+
+![Arquitectura-Travelhub-Vista Despliegue](https://github.com/user-attachments/assets/cdb6e0ed-c175-4a33-8c52-6dca3be746c1)
 
 ## Vista de información
 - Modelo: Información
