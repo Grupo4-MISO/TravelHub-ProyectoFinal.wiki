@@ -26,3 +26,8 @@
 ## Cuarta entrega
 - [Experimientos de Arquitectura](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Experimientos-de-Arquitectura)
 ---------------
+
+--------------
+## Quinta entrega
+- [Arquitectura refinado y detallado](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/arquitectura-refinado-y-detallado)
+---------------
