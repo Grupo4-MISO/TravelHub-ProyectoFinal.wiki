@@ -31,3 +31,8 @@
 ## Quinta entrega
 - [Arquitectura refinado y detallado](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/arquitectura-refinado-y-detallado)
 ---------------
+
+--------------
+## Sexta entrega
+- [Benchmark](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Benchmark)
+---------------
