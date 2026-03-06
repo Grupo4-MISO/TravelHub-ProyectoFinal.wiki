@@ -63,8 +63,10 @@ En consecuencia, las decisiones de diseño adoptadas en la arquitectura, particu
 
 <img width="788" height="96" alt="imagen" src="https://github.com/user-attachments/assets/a0eaaa62-e14c-4181-9778-2814d1f39d0c" />
 
+### Validación de peticiones
 
+Para el experimento, era importante validar que la API no retornara errores HTTP 400 o 500 durante el periodo de medición de la latencia. Para ello, se generó una gráfica que permite monitorear los códigos de respuesta HTTP y verificar que las solicitudes fueran procesadas correctamente.
 
+A partir de esta visualización, se confirma que el servicio respondió consistentemente con códigos HTTP 200, lo que indica que las peticiones fueron atendidas correctamente, ya sea a través de la capa de caché o mediante el flujo de consulta hacia los microservicios de inventarios y reservas.
 
-
- 
+<img width="1434" height="724" alt="imagen" src="https://github.com/user-attachments/assets/4b9607f4-82c1-4aa3-a5e1-46432a14b471" />
