@@ -43,5 +43,28 @@ La elección de este valor de TTL responde a un requerimiento del dominio del si
 <img width="842" height="344" alt="imagen" src="https://github.com/user-attachments/assets/72930418-0d06-411d-954a-453e9c605485" />
 
 
+### Análisis de latencia
+
+La finalidad del experimento es validar si la arquitectura propuesta permite cumplir con el requisito de latencia de 800 ms en el percentil 95 (p95). Para ello, se registraron las latencias de las solicitudes realizadas al servicio de búsquedas bajo condiciones de concurrencia, con el objetivo de analizar el desempeño del sistema frente a múltiples peticiones simultáneas. Estos datos fueron recopilados mediante Apache JMeter, herramienta que permitió registrar y visualizar las métricas de desempeño durante la prueba. A partir de esta información se generó la siguiente gráfica, en la que se observa la evolución de la latencia de las solicitudes a lo largo de las ejecuciones del experimento:
+
+<img width="1434" height="724" alt="imagen" src="https://github.com/user-attachments/assets/f09e289e-2355-4770-9ac8-1db1d4c5e8d0" />
+
+A partir de la gráfica se pueden identificar dos aspectos relevantes en relación con la latencia. En primer lugar, a medida que aumenta el número de usuarios concurrentes, también se incrementa la latencia. Esto evidencia una relación directa entre el nivel de concurrencia y el tiempo de respuesta, lo cual es un comportamiento esperado en sistemas distribuidos: al incrementarse la carga sobre la API, los recursos del sistema deben atender un mayor volumen de solicitudes simultáneas, lo que naturalmente puede generar mayores tiempos de procesamiento.
+
+En segundo lugar, se observa que la latencia, en términos generales, se mantiene por debajo del umbral de 800 ms, que corresponde al requisito definido para el percentil 95 (p95). Aunque se presentan algunos picos de latencia aproximadamente cada minuto, estos ocurren con baja frecuencia y pueden interpretarse como valores atípicos (outliers), posiblemente asociados a eventos puntuales como expiraciones de caché o fluctuaciones momentáneas en la carga del sistema. Dado su carácter esporádico, estos picos no representan un comportamiento preocupante ni comprometen el cumplimiento del requisito de latencia establecido.
+
+### Cumplimiento de latencia
+
+En el repositorio, específicamente en la ruta `experimentos/table.csv`, se encuentran registradas las **125,425 solicitudes** realizadas al endpoint del motor de búsquedas. Estas solicitudes corresponden al mismo conjunto de datos utilizado para construir la gráfica de latencia presentada previamente y constituyen la base para el cálculo de la latencia en el percentil 95 (p95).
+
+A partir del reporte generado por Apache JMeter, se observa que la latencia en el percentil 95 (p95) es de 779 ms. Este resultado indica que el 95 % de las solicitudes fueron atendidas en un tiempo igual o inferior a **779 ms**, cumpliendo así con el requisito no funcional establecido de 800 ms.
+
+En consecuencia, las decisiones de diseño adoptadas en la arquitectura, particularmente la implementación del patrón Cache-Aside Pattern, contribuyen de manera efectiva a optimizar el tiempo de respuesta del sistema. Esto permite garantizar que el motor de búsquedas opere dentro del umbral de latencia requerido, incluso bajo condiciones de concurrencia elevadas.
+
+<img width="788" height="96" alt="imagen" src="https://github.com/user-attachments/assets/a0eaaa62-e14c-4181-9778-2814d1f39d0c" />
+
+
+
+
 
  
