@@ -37,3 +37,7 @@
 - [Benchmark](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Benchmark)
 - [Prototipos de Navegación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Prototipos-de-Navegacion)
 ---------------
+
+## Séptima entrega
+- [Experimentación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/S%C3%A9ptima-entrega)
+---------------
