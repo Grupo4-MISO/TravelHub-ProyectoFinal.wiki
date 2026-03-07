@@ -70,3 +70,98 @@ Para el experimento, era importante validar que la API no retornara errores HTTP
 A partir de esta visualización, se confirma que el servicio respondió consistentemente con códigos HTTP 200, lo que indica que las peticiones fueron atendidas correctamente, ya sea a través de la capa de caché o mediante el flujo de consulta hacia los microservicios de inventarios y reservas.
 
 <img width="1434" height="724" alt="imagen" src="https://github.com/user-attachments/assets/4b9607f4-82c1-4aa3-a5e1-46432a14b471" />
+
+# Análisis de resultados - Experimento II
+
+## Introducción
+El siguiente experimento tuvo como objetivo evaluar cómo las decisiones arquitectónicas adoptadas —como el uso de una arquitectura basada en microservicios y el empleo de herramientas de orquestación para su despliegue, como Kubernetes— pueden influir en la capacidad de garantizar la disponibilidad del sistema.
+
+En particular, se busca analizar cómo diferentes factores, tales como la latencia en la respuesta de los servicios, la indisponibilidad de componentes o el alto consumo de recursos, pueden afectar el comportamiento general del sistema.
+
+Para abordar estos desafíos, se plantea la utilización de herramientas de monitoreo y observabilidad, como [Prometheus](https://prometheus.io/), con el fin de generar alertas que permitan identificar de manera oportuna posibles incidentes y proporcionar un nivel adecuado de visibilidad sobre el estado del ecosistema de Travel-Hub.
+
+## Configuración del clúster
+Una vez aprovisionado el clúster, es necesario instalar las herramientas de observabilidad que permitan consumir las métricas generadas por kubernetes para poder generar alertas a partir de estas. Como se mencionó anteriormente, se hará uso del stack de Prometheus, por lo que el primer paso sería instalarlo haciendo uso de [helm](https://helm.sh/):
+
+- `helm repo add prometheus-community https://prometheus-community.github.io`
+- `helm repo update`
+
+La instalación y creación de los recursos necesarios se harán en un namespace de kubernetes específico para separarlo de los recursos de Travel-hub
+- `kubectl create namespace monitoring`
+- helm install {nombre-prometheus} prometheus-community/kube-prometheus-stack -f values-eks.yaml -n monitoring
+
+Para poder configurar la forma en la que se quiere que Prometheus + Alertmanager notifiquen las alertas, en este caso se hace uso de un Webhook que publica un mensaje en Slack, sin embargo, se pueden configurar varias formas de notificar las alertas: por correo electrónico, llamadas, webhooks para integraciones personalizadas, etc. La configuración se realiza en el siguiente archivo que define la configuración del Alertmanager:
+
+```yaml
+alertmanager:
+  config:
+    global:
+      resolve_timeout: 5m
+    route:
+      group_by: ['alertname']
+      group_wait: 10s
+      group_interval: 1m
+      repeat_interval: 12h
+      receiver: 'slack-notifications'
+    receivers:
+    - name: 'slack-notifications'
+      slack_configs:
+      - api_url: '{url webhook}'
+        channel: '#travel-hub'
+        send_resolved: true
+    - name: 'null'
+```
+
+
+
+Una vez realizada la instalación de las herramientas es necesario esperar unos minutos a que se configuren todos los recursos necesarios, una vez completada Prometheus estará listo para su uso.
+
+A continiuación mostramos un grafico muy general de la forma en que Prometheus funciona dentro del clúster:
+<img width="479" height="351" alt="image" src="https://github.com/user-attachments/assets/012d16ca-c3eb-4ab3-a5e4-54427c9c9949" />
+
+## Creación de la regla
+
+Tras la correcta instalación de Prometheus, se define una regla de alerta que especifica la condición bajo la cual se debe generar una notificación. Esta regla permite detectar situaciones anómalas en el sistema y alertar al equipo cuando algún servicio o componente no opera conforme a lo esperado.
+
+```yaml
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: observabilidad-alerts-final
+  namespace: monitoring
+  labels:
+    release: my-prometheus
+spec:
+  groups:
+  - name: app-alerts
+    rules:
+    - alert: ExperimentAppDown
+      expr: kube_deployment_status_replicas_available{deployment="k8s-observability-experiment"} == 0 or absent(kube_deployment_status_replicas_available{deployment="k8s-observability-experiment"})
+      for: 1m
+      labels:
+        severity: critical
+      annotations:
+        summary: "La aplicación observabilidad no está disponible"
+```
+
+El anterior yaml define la configuración de la regla:
+- Nombre: ExperimentAppDown
+- Regla: `kube_deployment_status_replicas_available{deployment="k8s-observability-experiment"} == 0 or absent(kube_deployment_status_replicas_available{deployment="k8s-observability-experiment"})`. Esta regla valida que se tenga al menos una replica disponible del deployment definido, en este caso el deployment es k8s-observability-experiment.
+- Intervalo de tiempo: 1 Minuto.
+
+## Ejecución del experimento
+Una vez creada la regla, ya se tienen todos los elementos necesarios para poder realizar el experimento, la idea es indiponibilizar el Deployment que se definió en la regla para que sea detectado por Kubernetes y se genere la alerta para que se notifique por medio de un mensaje de Slack, en menos de un segundo.
+
+# Mostrar experimento
+
+## Conclusiones
+
+El uso de Prometheus como herramienta de monitoreo permite alcanzar un alto nivel de observabilidad sobre los distintos componentes que conforman el proyecto. Gracias a su capacidad para recolectar y almacenar métricas provenientes de múltiples fuentes, es posible supervisar de manera continua el estado de los recursos del clúster y de los servicios desplegados en él, lo que facilita la detección temprana de problemas que puedan afectar el rendimiento o la disponibilidad del sistema.
+
+Adicionalmente, Prometheus permite automatizar la creación de reglas de alerta mediante scripts o configuraciones dinámicas que se ejecuten cuando se despliega un nuevo recurso dentro del clúster. De esta manera, es posible garantizar que los nuevos servicios queden monitoreados desde el momento de su creación, sin que los equipos de desarrollo deban encargarse manualmente de la configuración inicial de alertas básicas. Esto contribuye a reducir la carga operativa y promueve la adopción de buenas prácticas de observabilidad dentro del ciclo de desarrollo.
+
+Por otra parte, el amplio conjunto de métricas disponibles permite definir alertas que van más allá de la simple detección de fallos evidentes, como la caída de un Pod. Es posible monitorear el consumo de recursos de cada servicio como CPU, memoria o almacenamiento, así como indicadores relacionados con el desempeño de las aplicaciones, por ejemplo la latencia de respuesta, el número de peticiones procesadas o la tasa de errores. Este tipo de métricas permite identificar patrones de degradación en el servicio antes de que se produzca una interrupción completa.
+
+Asimismo, el uso de estas métricas facilita la definición de indicadores clave de servicio (SLI), los cuales pueden emplearse para establecer objetivos de nivel de servicio (SLO). A partir de estos objetivos es posible definir umbrales claros que determinen cuándo un servicio se encuentra operando dentro de los niveles esperados de calidad o cuándo se requiere una intervención por parte del equipo técnico. De esta forma, las alertas no solo responden a fallos inmediatos, sino también al incumplimiento de los objetivos de rendimiento y disponibilidad previamente definidos.
+
+En conjunto, estas capacidades convierten a Prometheus en una herramienta fundamental para implementar una estrategia de observabilidad sólida dentro del ecosistema del proyecto. Al combinar la recolección de métricas, la definición de alertas y el establecimiento de indicadores y objetivos de servicio, es posible mejorar la capacidad de monitoreo del sistema, facilitar la detección proactiva de incidentes y contribuir a mantener la disponibilidad, estabilidad y calidad del servicio a lo largo del tiempo.
