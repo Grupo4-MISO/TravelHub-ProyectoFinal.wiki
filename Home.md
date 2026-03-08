@@ -3,42 +3,40 @@
 - Juan Camilo Mora
 - Daniel Andrade
 - Daniel Oicata
-
+---------------
 -------------
-
 ## Primera entrega
 - [Acta de compromisos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Acuerdos-de-equipo)
 - [Tablero de github](https://github.com/orgs/Grupo4-MISO/projects/1)
 - [Tablero en Jira](https://uniandes-team-vifrjygw.atlassian.net/jira/software/projects/TVH/boards/1)
 - [Vídeo primera semana](https://voicethread.com/myvoice/thread/32750982/185500396)
-
+---------------
 -------------
 ## Segunda entrega
 - [Hoja de trabajo](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Hoja-de-trabajo)
 - [Visión de Arquitectura](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Visión-de-Arquitectura)
-
+---------------
 -------------
 ## Tercera entrega
 - [Hoja de trabajo escenarios de calidad](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 - [Frameworks y ambientes](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Frameworks-y-Ambientes)
-
 --------------
+---------------
 ## Cuarta entrega
 - [Experimientos de Arquitectura](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Experimientos-de-Arquitectura)
 ---------------
-
 --------------
 ## Quinta entrega
 - [Arquitectura refinado y detallado](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/arquitectura-refinado-y-detallado)
 ---------------
-
 --------------
 ## Sexta entrega
 - [Benchmark](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Benchmark)
 - [Prototipos de Navegación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Prototipos-de-Navegacion)
 ---------------
-
+---------------
 ## Séptima entrega
 - [Experimentación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/S%C3%A9ptima-entrega)
 - [Prototipos Finales de Navegación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Prototipos-de-Navegaci%C3%B3n-%E2%80%90-Final)
+---------------
 ---------------
