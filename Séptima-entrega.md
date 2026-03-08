@@ -152,7 +152,27 @@ El anterior yaml define la configuración de la regla:
 ## Ejecución del experimento
 Una vez creada la regla, ya se tienen todos los elementos necesarios para poder realizar el experimento, la idea es indiponibilizar el Deployment que se definió en la regla para que sea detectado por Kubernetes y se genere la alerta para que se notifique por medio de un mensaje de Slack, en menos de un segundo.
 
-# Mostrar experimento
+Acá se muestra la Alerta creada en Prometheus, con esto sabemos que esta activa y el estado en el que se encuentra:
+<img width="1912" height="605" alt="image" src="https://github.com/user-attachments/assets/d1e85362-3651-42fb-86e3-d8c76181b9df" />
+
+Para poder simular un escenario que permita disparar la alerta que se configuró para poder hacer seguimiento al deployment de prueba, una de los mecanismos que se pueden utilizar es el escalamiento manual que permite hacer kubernetes, si se escala a 0 el Deployment la alerta deberá detectarlo y enviar la notificación, que en este caso es un mensaje en un canal de Slack.
+<img width="1624" height="544" alt="image" src="https://github.com/user-attachments/assets/d0802c11-55f1-4635-b414-96452442d6bb" />
+
+Una vez realizado el escalado de la aplicación, es necesario esperar por el tiempo definido en la alerta para que llegue la alerta a Slack.
+Es posible ver en el Dashboard de Prometheus el estado de la alerta, con esto también se puede identificar que la alerta esta configurada correctamente:
+<img width="1904" height="402" alt="image" src="https://github.com/user-attachments/assets/e06f0bf9-0ce5-43ea-853d-d501abd0e75c" />
+En este caso, la alerta pasó a un estado Pending, lo que quiere decir que esta siendo encolada para ser notificada.
+
+Luego de aproximadamente 1 min, que es el tiempo que espera Prometheus para identificar que el servicio realmente se encuentra no disponible, que es un parámetro configurable al momento de crear la regla, se envía la alerta a Slack:
+<img width="1496" height="130" alt="image" src="https://github.com/user-attachments/assets/540f8baa-fadf-4af0-9cf5-109fc928e64c" />
+
+Es posible entrar en la alerta, para poder ver el detalle de la misma, esto se pueda configurar al momento de crear la alerta:
+<img width="1098" height="292" alt="image" src="https://github.com/user-attachments/assets/bfc1dbf0-a079-42b4-ac03-9feb9bb32040" />
+
+
+Una vez verificado que la alerta es notificada correctamente se puede volver a escalar nuevamente el deployment, lo cual, luego de unos minutos, genera otra notificación indicando que el servicio se encuentra disponible nuevamente, para esto no fue necesario hacer ninguna configuración, Prometheus se encarga de la gestión de las alertas de recuperación.
+<img width="693" height="233" alt="image" src="https://github.com/user-attachments/assets/016cab55-33fe-4f75-b720-e06544ea7302" />
+
 
 ## Conclusiones
 
