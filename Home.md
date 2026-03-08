@@ -38,5 +38,6 @@
 ## Séptima entrega
 - [Experimentación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/S%C3%A9ptima-entrega)
 - [Prototipos Finales de Navegación](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Prototipos-de-Navegaci%C3%B3n-%E2%80%90-Final)
+- [Modelos arquitectura ajustados](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Modelos-arquitectura-ajustados)
 ---------------
 ---------------
