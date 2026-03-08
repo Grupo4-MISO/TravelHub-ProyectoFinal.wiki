@@ -1,10 +1,10 @@
 ## Vista funcional
 
-![Arquitectura-Travelhub-Vista funcional](https://github.com/user-attachments/assets/7930d02f-4b00-4251-94e1-613c1cdf2475)
+![Arquitectura-Travelhub-Vista funcional](https://github.com/user-attachments/assets/9239bc8e-069b-4496-a985-c4eff3abb85f)
 
 ## Vista despliegue
 
-![Arquitectura-Travelhub-Vista Despliegue](https://github.com/user-attachments/assets/c1fb56d0-847b-4b9f-86a2-589f84724789)
+![Arquitectura-Travelhub-Vista Despliegue](https://github.com/user-attachments/assets/9059600a-3afc-4517-84cd-c5bb912ff68f)
 
 ## Vista de información
 <img width="1205" height="811" alt="image" src="https://github.com/user-attachments/assets/b7fefb4f-1cb1-4ec1-9c4b-271822ef5519" />
