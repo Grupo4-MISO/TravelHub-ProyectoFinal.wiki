@@ -1,7 +1,7 @@
 
 Los prototipos de navegación se elaboraron en Figma. Cuentan con un flujo de navegación que permite al usuario explorar todas las funcionalidades planeadas tanto para la versión web como para la versión movil de TravelHub.
 
-Recomendamos ver los videos de guía del usuario antes de navegar en los prototipos o simplemente avanzar entre las diferentes vistas utilizando las flechas de navegación de figma. Los videos fueron realizados con clipchamp, los efectos y herramientas de edición corresponden al dominio de dicha plataforma.  
+Recomendamos ver los videos de guía del usuario antes de navegar en los prototipos o simplemente avanzar entre las diferentes vistas utilizando las flechas de navegación de Figma (las que se encuentran en la parte inferior del prototipo, generan el mismo flujo). Los videos fueron realizados con clipchamp, los efectos y herramientas de edición corresponden al dominio de dicha plataforma.  
 
 ## Prototipo Web
 - [Ingrese aquí al prototipo de navegación Web](https://www.figma.com/proto/jBjmD2xDtKZ2qYDDEbHWfy/TravelHub?node-id=201-2961&p=f&t=rrYrfSVajGjaKGS2-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3)
