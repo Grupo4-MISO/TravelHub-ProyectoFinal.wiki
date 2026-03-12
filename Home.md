@@ -41,3 +41,6 @@
 - [Modelos arquitectura ajustados](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Modelos-arquitectura-ajustados)
 ---------------
 ---------------
+## Octava entrega
+- [Documentación técnica de los prototipos]()
+- [Manual de Usuario]()
