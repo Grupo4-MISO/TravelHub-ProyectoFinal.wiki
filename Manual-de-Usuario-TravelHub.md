@@ -1,8 +1,8 @@
 ## :speaker: Consulte los videos :movie_camera::vhs:
 
 Para una idea completa de como interactuar con el prototipo, recomendamos ver los videos publicados durante la semana 7.
- - [video de guía para el usuario de la versión web](https://www.youtube.com/watch?v=10gWG1UdHRA) 
- - [video de guía para el usuario de la versión móvil](https://www.youtube.com/watch?v=lcuO6-mM7EI) 
+ - [Video de guía para el usuario de la versión web](https://www.youtube.com/watch?v=10gWG1UdHRA) 
+ - [Video de guía para el usuario de la versión móvil](https://www.youtube.com/watch?v=lcuO6-mM7EI) 
 
 El sistema busca ser completamente intuitivo para un usuario que haya interactuado antes con aplicaciones de turismo, a continuación encontrará los aspectos que debe tener en cuenta para navegar y utilizar el sistema.
 
