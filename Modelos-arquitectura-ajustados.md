@@ -7,7 +7,7 @@
 ![Arquitectura-Travelhub-Vista Despliegue](https://github.com/user-attachments/assets/9059600a-3afc-4517-84cd-c5bb912ff68f)
 
 ## Vista de información
-<img width="1205" height="811" alt="image" src="https://github.com/user-attachments/assets/b7fefb4f-1cb1-4ec1-9c4b-271822ef5519" />
+<img width="1205" height="811" alt="image" src="https://github.com/user-attachments/assets/f1d14f3c-dd37-44e1-8640-a4676d9ed99b" />
 
 ## Decisiones Arquitectónicas
 
