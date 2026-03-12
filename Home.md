@@ -42,5 +42,5 @@
 ---------------
 ---------------
 ## Octava entrega
-- [Documentación técnica de los prototipos]()
-- [Manual de Usuario]()
+- [Documentación técnica de los prototipos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Documentaci%C3%B3n-T%C3%A9cnica-de-los-Prototipos)
+- [Manual de Usuario](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Manual-de-Usuario-TravelHub)
