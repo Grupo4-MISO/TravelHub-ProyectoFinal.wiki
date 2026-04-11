@@ -39,9 +39,9 @@ Para mantener la integridad del repositorio y un historial de cambios limpio, se
     * *Ejemplo:* `feat: HU001 implementar validación de tokens JWT`.
 7. Integración Continua (CI) y Validación Automática
 La rama develop cuenta con un Pipeline de Integración Continua (CI) vinculado. Cada vez que se solicita un merge o se realiza un cambio, el sistema ejecuta automáticamente los siguientes procesos:
-* Ejecución de Pruebas Unitarias: Validación de la lógica de negocio para asegurar que los nuevos cambios no rompan funcionalidades existentes.
-* Compilación del Proyecto: Verificación de que el código es estable y está libre de errores sintácticos o de dependencias.
-* Análisis Estático (Opcional): Revisión automática de estándares de seguridad y arquitectura.
+   * Ejecución de Pruebas Unitarias: Validación de la lógica de negocio para asegurar que los nuevos cambios no rompan funcionalidades existentes.
+   * Compilación del Proyecto: Verificación de que el código es estable y está libre de errores sintácticos o de dependencias.
+   * Análisis Estático (Opcional): Revisión automática de estándares de seguridad y arquitectura.
 
 [!IMPORTANT]
 El paso exitoso de este pipeline es un requisito obligatorio para que los cambios sean aptos para su integración definitiva, garantizando así la estabilidad del entorno de desarrollo.
@@ -50,8 +50,8 @@ El paso exitoso de este pipeline es un requisito obligatorio para que los cambio
 
 8. Revisión por Pares (Code Review)
 Para asegurar que el código no solo funcione, sino que sea mantenible y de alta calidad, implementamos un proceso de Revisión de Pares. Antes de integrar cualquier cambio en develop, un miembro del equipo debe actuar como revisor para validar:
-* Cumplimiento de Estándares: Adherencia a las guías de estilo y convenciones del proyecto.
-* Detección de "Code Smells": Identificación de código redundante, funciones excesivamente complejas o falta de modularidad.
-* Transferencia de Conocimiento: Asegurar que más de una persona comprenda la implementación de la nueva funcionalidad.
-* Optimización: Sugerir mejores enfoques que puedan haber sido pasados por alto.
+   * Cumplimiento de Estándares: Adherencia a las guías de estilo y convenciones del proyecto.
+   * Detección de "Code Smells": Identificación de código redundante, funciones excesivamente complejas o falta de modularidad.
+   * Transferencia de Conocimiento: Asegurar que más de una persona comprenda la implementación de la nueva funcionalidad.
+   * Optimización: Sugerir mejores enfoques que puedan haber sido pasados por alto.
 ---
