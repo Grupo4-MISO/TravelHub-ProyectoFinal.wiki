@@ -1,1 +1,0 @@
-Evidencias relacionadas del trabajo realizado del primer sprint:
