@@ -6,7 +6,11 @@
 ---------------
 
 ## Sprint I
+
 A continuación se van a relacionar los recursos respectivos del primer Sprint de trabajo:
+
+
+- [**Cierre Sprint I**](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Cierre-Sprint-I)
 
 -------------
 ## Primera entrega
