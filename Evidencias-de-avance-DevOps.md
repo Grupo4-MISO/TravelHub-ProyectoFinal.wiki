@@ -6,6 +6,8 @@ Muestra del resultado de la última ejecución de los [actions](https://github.c
 
 Cada action compila el proyecto y ejecuta las pruebas definidas para cada servicio, para garatnizar que todas se ejecutan correctamente.
 En caso de que alguna prueba falle, falla el pipeline y no se permite hacer merge del PR hasta que se corrijan los test que fallan.
+<img width="833" height="690" alt="image" src="https://github.com/user-attachments/assets/a47751ac-d161-42c5-ad68-0a19731c0b34" />
+
 
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
