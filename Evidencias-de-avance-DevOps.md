@@ -20,6 +20,11 @@ En los siguientes enlaces podemos ver la información de los PRs y su estado act
 También podemos ver los commits y PRs hechos en la pestaña del resumen de actividad de los repos:
 <img width="949" height="572" alt="image" src="https://github.com/user-attachments/assets/1b3392a7-c0e3-419c-ba99-e11a3400a774" />
 
+## Commits
+
+En el siguiente enlace se ven los contribuyentes de commits a los repositorios:
+- [Commits backend](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/graphs/contributors)
+- [Commits frontend](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal-FrontEnd)
 
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
@@ -76,7 +81,6 @@ La rama develop cuenta con un Pipeline de Integración Continua (CI) vinculado. 
    * Compilación del Proyecto: Verificación de que el código es estable y está libre de errores sintácticos o de dependencias.
    * Análisis Estático (Opcional): Revisión automática de estándares de seguridad y arquitectura.
 
-[!IMPORTANT]
 El paso exitoso de este pipeline es un requisito obligatorio para que los cambios sean aptos para su integración definitiva, garantizando así la estabilidad del entorno de desarrollo.
 
 <img width="1285" height="927" alt="image" src="https://github.com/user-attachments/assets/f1e4449d-4933-4ce7-9c14-e25749e529ea" />
