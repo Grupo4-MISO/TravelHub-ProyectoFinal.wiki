@@ -1,5 +1,6 @@
 
 # Ejecución pruebas automáticas
+Muestra del resultado de la última ejecución de los [actions](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/actions):
 ![CI Status](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/actions/workflows/pr-develop-ci.yml/badge.svg)
 
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
