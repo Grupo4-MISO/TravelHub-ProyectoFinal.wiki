@@ -15,7 +15,7 @@
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/022bd7a5-f71c-46a2-bc8f-720b30e9b973" />
 
 ## Retrospectiva de Grupo 
-<img width="1500" height="800" alt="image" src="https://github.com/user-attachments/assets/ea721c81-bacb-4f87-9520-03f9658883c3" />
+<img width="1294" height="1207" alt="image" src="https://github.com/user-attachments/assets/3cf39c41-42a8-4876-91bd-8fb6234059b8" />
 
 
 
