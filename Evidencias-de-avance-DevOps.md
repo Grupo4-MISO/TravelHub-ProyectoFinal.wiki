@@ -9,6 +9,14 @@ En caso de que alguna prueba falle, falla el pipeline y no se permite hacer merg
 <img width="833" height="690" alt="image" src="https://github.com/user-attachments/assets/a47751ac-d161-42c5-ad68-0a19731c0b34" />
 
 
+# Commits y Pull Request a los proyectos
+
+## Pull Requests
+
+- [PRs abiertos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+is%3Aopen)
+- [PRs merged](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+is%3Amerged)
+- [PRs por etiqueta](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+label%3Afeature)
+
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
 Para garantizar la estabilidad del código y facilitar la colaboración entre los miembros del equipo, implementamos **Gitflow**. Este flujo de trabajo permite que cada nueva funcionalidad, corrección o mejora se desarrolle de forma aislada, asegurando que la rama principal siempre contenga código listo para producción.
