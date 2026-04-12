@@ -24,7 +24,12 @@ También podemos ver los commits y PRs hechos en la pestaña del resumen de acti
 
 En el siguiente enlace se ven los contribuyentes de commits a los repositorios:
 - [Commits backend](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/graphs/contributors)
+
+<img width="1004" height="896" alt="imagen" src="https://github.com/user-attachments/assets/905b25dc-3dc7-44fa-b8e3-a8836c9d922c" />
+
 - [Commits frontend](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal-FrontEnd)
+
+<img width="958" height="788" alt="imagen" src="https://github.com/user-attachments/assets/09d53385-0450-47ad-896f-15e984d5ab9c" />
 
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
