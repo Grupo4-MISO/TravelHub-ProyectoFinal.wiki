@@ -12,7 +12,7 @@
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/4168de2c-9730-4ebd-801a-4a7e9bb63929" />
 
 ## Value Chart Sprint
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/022bd7a5-f71c-46a2-bc8f-720b30e9b973" />
+<img width="1020" height="554" alt="imagen" src="https://github.com/user-attachments/assets/0beb9e47-ee42-4121-b716-c4f936738d44" />
 
 ## Code Coverage Chart 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/bf49ce83-26bd-4698-ac8e-5beea20c4ec4" />
