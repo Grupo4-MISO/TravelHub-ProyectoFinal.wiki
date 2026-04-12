@@ -1,4 +1,4 @@
-# Metodología de Trabajo: Gitflow
+# Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
 Para garantizar la estabilidad del código y facilitar la colaboración entre los miembros del equipo, implementamos **Gitflow**. Este flujo de trabajo permite que cada nueva funcionalidad, corrección o mejora se desarrolle de forma aislada, asegurando que la rama principal siempre contenga código listo para producción.
 
@@ -19,6 +19,16 @@ Para garantizar la estabilidad del código y facilitar la colaboración entre lo
 * **`release/`**: Ramas de preparación para un nuevo despliegue a producción; se utilizan para pruebas finales y correcciones menores.
     * **Origen:** `develop`.
     * **Destino:** `main` y `develop`.
+
+### 3. Estrategia de Versionamiento (SemVer)
+Adoptamos el estándar de Versionamiento Semántico (Semantic Versioning) para identificar los lanzamientos en producción mediante el formato 
+MAJOR.MINOR.PATCH:
+
+    * MAJOR: Cambios que rompen la compatibilidad hacia atrás.
+
+    * MINOR: Incorporación de nuevas funcionalidades (retrocompatibles).
+
+    * PATCH: Corrección de errores o errores críticos (bugfixes).
 
 ---
 
