@@ -1,3 +1,7 @@
+
+# Ejecución pruebas automáticas
+![CI Status](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/actions/workflows/pr-develop-ci.yml/badge.svg)
+
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
 Para garantizar la estabilidad del código y facilitar la colaboración entre los miembros del equipo, implementamos **Gitflow**. Este flujo de trabajo permite que cada nueva funcionalidad, corrección o mejora se desarrolle de forma aislada, asegurando que la rama principal siempre contenga código listo para producción.
@@ -65,3 +69,4 @@ Para asegurar que el código no solo funcione, sino que sea mantenible y de alta
    * Transferencia de Conocimiento: Asegurar que más de una persona comprenda la implementación de la nueva funcionalidad.
    * Optimización: Sugerir mejores enfoques que puedan haber sido pasados por alto.
 ---
+
