@@ -8,14 +8,18 @@ Cada action compila el proyecto y ejecuta las pruebas definidas para cada servic
 En caso de que alguna prueba falle, falla el pipeline y no se permite hacer merge del PR hasta que se corrijan los test que fallan.
 <img width="833" height="690" alt="image" src="https://github.com/user-attachments/assets/a47751ac-d161-42c5-ad68-0a19731c0b34" />
 
-
 # Commits y Pull Request a los proyectos
 
 ## Pull Requests
 
+En los siguientes enlaces podemos ver la información de los PRs y su estado actual.
 - [PRs abiertos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+is%3Aopen)
 - [PRs merged](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+is%3Amerged)
 - [PRs por etiqueta](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/pulls?q=is%3Apr+label%3Afeature)
+
+También podemos ver los commits y PRs hechos en la pestaña del resumen de actividad de los repos:
+<img width="949" height="572" alt="image" src="https://github.com/user-attachments/assets/1b3392a7-c0e3-419c-ba99-e11a3400a774" />
+
 
 # Manual de Metodología de Trabajo: Gitflow y Estándares de Calidad
 
