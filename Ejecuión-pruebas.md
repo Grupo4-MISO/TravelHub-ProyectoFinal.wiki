@@ -188,6 +188,7 @@ cypress/
 │
 ├── utils/
 │   └── helper.ts
+```
 
 ## Ejecución de pruebas
 
