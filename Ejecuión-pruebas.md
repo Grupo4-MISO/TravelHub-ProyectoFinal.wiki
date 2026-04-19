@@ -194,6 +194,7 @@ cypress/
 
 <img width="435" height="233" alt="imagen" src="https://github.com/user-attachments/assets/4c1a9037-3362-4b7c-b0fe-f8c0a2c97809" />
 
+
 <img width="426" height="203" alt="imagen" src="https://github.com/user-attachments/assets/293caef7-72d4-4c6d-8c21-e9173f5e711d" />
 
 <img width="434" height="362" alt="imagen" src="https://github.com/user-attachments/assets/18ec6720-2050-47d1-8aab-093438b94444" />
