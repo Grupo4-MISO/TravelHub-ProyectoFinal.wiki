@@ -18,6 +18,7 @@ A continuación se van a relacionar los recursos respectivos del primer Sprint d
 - [CI-CD](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Parametrizaci%C3%B3n-de-integraci%C3%B3n-continua---despliegue-continuo)
 - [Commits-PR](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Commits-%E2%80%90-PR)
 - [Flujo trabajo](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
+- [Pruebas](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Ejecuci%C3%B3n-pruebas)
 
 # Historico Planeación - Proyecto Final I
 -------------
