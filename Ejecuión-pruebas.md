@@ -122,3 +122,81 @@ La estrategia de pruebas implementa buenas prácticas de desarrollo, tales como:
 ## Evidencias - MS Búsquedas
 
 <img width="781" height="500" alt="imagen" src="https://github.com/user-attachments/assets/93fe230c-8fcc-40d3-be20-6da4cdd62dd4" />
+
+# Documentación de Pruebas End-to-End (E2E) con Cypress en Angular
+
+## Introducción
+
+Las pruebas End-to-End (E2E) son un tipo de pruebas que validan el comportamiento completo de una aplicación desde la perspectiva del usuario final. Estas pruebas simulan interacciones reales con la interfaz gráfica, verificando que todos los componentes del sistema funcionen correctamente de manera integrada.
+
+En este proyecto, las pruebas E2E se implementan utilizando **Cypress** en una aplicación desarrollada con **Angular**, siguiendo el patrón de diseño **Page Object Model (POM)**. Este enfoque permite estructurar el código de pruebas de manera modular, mantenible y escalable.
+
+---
+
+## Objetivos de las Pruebas E2E
+
+- Validar flujos completos de usuario (login, búsqueda, navegación, etc.).
+- Detectar errores de integración entre frontend y backend.
+- Garantizar la correcta interacción entre componentes UI.
+- Asegurar la calidad del sistema desde la perspectiva del usuario.
+
+---
+
+## Herramienta Utilizada: Cypress
+
+**Cypress** es un framework moderno para pruebas E2E que permite:
+
+- Ejecución rápida en navegador real.
+- Interacción directa con el DOM.
+- Debugging sencillo.
+- Automatización de flujos complejos.
+
+### Características relevantes:
+
+- Esperas automáticas (`auto-waiting`)
+- Simulación de eventos del usuario
+- Acceso a elementos mediante selectores
+- Manejo de asincronía sin promesas explícitas
+
+---
+
+## Patrón de Diseño: Page Object Model (POM)
+
+El patrón **Page Object Model** consiste en abstraer la lógica de interacción con la interfaz en clases independientes llamadas *Page Objects*.
+
+### Ventajas:
+
+- Reutilización de código
+- Separación de responsabilidades
+- Mantenimiento simplificado
+- Mayor legibilidad de las pruebas
+
+---
+
+## Estructura del Proyecto
+
+```bash
+cypress/
+│
+├── e2e/
+│   └── login.cy.ts
+│
+├── pages/
+│   ├── login.ts
+│   ├── toastr.ts
+│   └── search-bar.ts
+│
+├── utils/
+│   └── helper.ts
+
+## Ejecución de pruebas
+
+<img width="435" height="233" alt="imagen" src="https://github.com/user-attachments/assets/4c1a9037-3362-4b7c-b0fe-f8c0a2c97809" />
+
+<img width="426" height="203" alt="imagen" src="https://github.com/user-attachments/assets/293caef7-72d4-4c6d-8c21-e9173f5e711d" />
+
+<img width="434" height="362" alt="imagen" src="https://github.com/user-attachments/assets/18ec6720-2050-47d1-8aab-093438b94444" />
+
+<img width="460" height="361" alt="imagen" src="https://github.com/user-attachments/assets/d6af0053-0120-41f9-8c33-ef2f3e3c1bec" />
+
+<img width="444" height="366" alt="imagen" src="https://github.com/user-attachments/assets/60848c2a-3b24-44a3-baf4-aa0ff1a0d178" />
