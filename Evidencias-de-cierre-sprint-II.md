@@ -81,3 +81,56 @@ La curva es **creciente y ligeramente desacelerada**:
 - Semana 2: 18 (mantiene)
 - Semana 3: 19 (se recupera)
 - Semana 4: 16 (baja leve, pero todavía alto)
+
+## Retrospectiva
+
+A continuación, se adjunta el diagrama de estrella para nuestra restrospectiva:
+
+<img width="1128" height="831" alt="imagen" src="https://github.com/user-attachments/assets/a782f56e-0f85-46a2-8ee8-0379d7393251" />
+
+## Análisis de la retrospectiva – Diagrama Estrella de Mar
+
+### Stop – Aspectos a eliminar urgentemente
+El equipo ha identificado hábitos que dañan la predictibilidad, la transparencia y la colaboración:
+- **Aislamiento y falta de comunicación**: trabajar por separado sin integrarse al equipo genera silos y retrabajos.
+- **Mala gestión de tiempos y compromisos**: no respetar fechas ni cumplir lo pactado erosiona la confianza con stakeholders y dentro del equipo.
+- **Estimación sin considerar incertidumbre**: ignorar riesgos técnicos lleva a sobreestimaciones o incumplimientos.
+- **Cambios sin aviso y dejar tareas para el final**: introducen caos y estrés, dificultando la planificación.
+
+### Keep doing – Prácticas que deben consolidarse
+El equipo ya cuenta con una base sólida de ingeniería y colaboración:
+- **Pair programming** y **revisión de código** mejoran la calidad y comparten conocimiento.
+- **Dueños individuales por HU** aseguran responsabilidad clara, sin perder colaboración.
+- **Integración continua y Pull Requests** mantienen el código estable y revisado.
+- **Reuniones para aclarar objetivos** y **demostraciones conjuntas** alinean al equipo y detectan errores temprano.
+- **Pruebas manuales** y **DoR** garantizan que las tareas estén listas antes de ser trabajadas.
+- **Ayuda activa** y **puntualidad** fortalecen la cultura de equipo.
+
+### Start – Oportunidades de mejora
+Tres iniciativas muy valiosas para el siguiente sprint:
+1. **TDD en Historias de Usuario**  
+   - Beneficio: reduce defectos, documenta el comportamiento esperado y facilita el refactoring.  
+   - Acción: dedicar 1 hora de capacitación interna y aplicar TDD en al menos una HU compleja.
+2. **Visibilidad de disponibilidad para ayudar**  
+   - Beneficio: elimina tiempos muertos y acelera el desbloqueo de compañeros.  
+   - Acción: implementar un check-in diario rápido (“¿Quién terminó y puede ayudar?”) o usar un canal de Slack/Teams.
+3. **Herramientas de análisis estático de código**  
+   - Beneficio: detecta problemas de estilo, seguridad y mantenibilidad automáticamente.  
+   - Acción: elegir una herramienta (SonarQube, ESLint, Pylint, etc.) e integrarla al pipeline de CI.
+
+---
+
+## Próximos pasos (plan de acción para el próximo sprint)
+
+| Acción | Responsable | Fecha límite | Criterio de éxito |
+|--------|-------------|--------------|-------------------|
+| **Reunión de 30 min** para socializar la reclasificación y acordar el compromiso de eliminar los ítems de **Stop** | Scrum Master | Antes del primer día del sprint | El equipo entiende y acepta los cambios |
+| **Implementar TDD** en una historia de usuario prioritaria | Equipo de desarrollo (pareja asignada) | Fin del sprint | La HU tiene pruebas unitarias escritas antes del código de producción |
+| **Establecer un canal** para notificar disponibilidad de ayuda | Todo el equipo | Día 1 del sprint | Al menos 3 instancias de ayuda |
+| **Seguimiento en daily meeting**  | Scrum Master | Cada daily | Reducción visible de comportamientos aislados y cambios sin aviso |
+
+---
+
+## Conclusión
+
+El equipo tiene una base excelente de prácticas colaborativas y técnicas (Keep doing). El principal desafío está en **erradicar malos hábitos de comunicación y planificación** (Stop). Las tres propuestas de Start son maduras y atacan puntos débiles comunes. Con este plan de acción, el próximo sprint puede elevar significativamente su predictibilidad y calidad.
