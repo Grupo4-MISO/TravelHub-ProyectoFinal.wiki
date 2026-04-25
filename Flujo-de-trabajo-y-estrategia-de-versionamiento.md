@@ -55,4 +55,4 @@ La rama develop cuenta con un Pipeline de Integración Continua (CI) vinculado. 
 
 El paso exitoso de este pipeline es un requisito obligatorio para que los cambios sean aptos para su integración definitiva, garantizando así la estabilidad del entorno de desarrollo.
 
-<img width="1285" height="927" alt="image" src="https://github.com/user-attachments/assets/f1e4449d-4933-4ce7-9c14-e25749e529ea" />
+<img width="964" height="504" alt="imagen" src="https://github.com/user-attachments/assets/b831e360-eb7d-4902-906e-c02e0230d312" />
