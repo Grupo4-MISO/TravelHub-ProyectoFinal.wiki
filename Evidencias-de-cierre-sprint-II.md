@@ -148,6 +148,36 @@ La curva es **creciente y ligeramente desacelerada**:
 - Semana 3: 19 (se recupera)
 - Semana 4: 16 (baja leve, pero todavía alto)
 
+## Release burndown chart
+
+<img width="832" height="509" alt="imagen" src="https://github.com/user-attachments/assets/9c506a97-5bca-431e-bc9a-268fa3cb9089" />
+
+## Análisis del Release Burndown Chart
+
+## Datos clave
+- **Fechas del eje X:** 19/03/2026 – 28/05/2026 (hitos: 18/04, 28/04, 08/05, 18/05, 28/05)
+- **Rango del eje Y:** 0 – 118 puntos de historia (PHU)
+- **Línea guía:** Trayectoria ideal de consumo de puntos
+- **Línea PHU:** Puntos de historia de usuario restantes reales
+
+## Situación actual
+Al finalizar el **Sprint II** (fecha aproximada: 18/04/2026 o 28/04/2026, según la escala), se alcanzaron **casi 42 puntos de historia restantes**.
+
+## Interpretación
+- El equipo ha reducido significativamente el trabajo pendiente desde el inicio del release.
+- La diferencia entre la línea PHU y la línea guía indica si se está adelantado o atrasado. Con 42 puntos restantes, se puede comparar con el valor ideal en esa misma fecha.
+- El progreso hasta Sprint II muestra una tendencia descendente consistente, aunque habría que ver si la pendiente real coincide con la planificada.
+
+## Code coverage chart
+
+<img width="724" height="395" alt="imagen" src="https://github.com/user-attachments/assets/afcae1df-13ba-428a-b082-1fbaae6c55b3" />
+
+## Análisis de cobertura – Sprint II
+
+- **Cobertura más alta:** Búsquedas con 91%. Muy bien.
+- **Promedio general:** Aproximadamente 82%. Es un nivel aceptable.
+- **La mayoría** de los microservicios están entre 80% y 87%, lo que muestra consistencia.
+
 ## Retrospectiva
 
 A continuación, se adjunta el diagrama de estrella para nuestra restrospectiva:
