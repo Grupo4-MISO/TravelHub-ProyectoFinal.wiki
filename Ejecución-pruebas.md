@@ -113,7 +113,7 @@ La estrategia de pruebas implementa buenas prácticas de desarrollo, tales como:
 
 ## Evidencias - MS Reservas
 
-<img width="772" height="658" alt="imagen" src="https://github.com/user-attachments/assets/9f2e36f7-9f1f-4562-8a2d-99d2511b5221" />
+<img width="921" height="659" alt="imagen" src="https://github.com/user-attachments/assets/3c81f21d-960f-40b9-999e-e29b7d190e98" />
 
 ## Evidencias - MS Autorización
 
@@ -125,8 +125,15 @@ La estrategia de pruebas implementa buenas prácticas de desarrollo, tales como:
 
 ## Evidencias - MS Clientes
 
-<img width="761" height="402" alt="imagen" src="https://github.com/user-attachments/assets/e24bc241-4616-4d8b-b25b-a6e714c924b8" />
+<img width="709" height="409" alt="imagen" src="https://github.com/user-attachments/assets/3cd9cc86-2959-4448-803f-37da30d4bd40" />
 
+## Evidencias - MS Proveedores
+
+<img width="628" height="340" alt="imagen" src="https://github.com/user-attachments/assets/eef9f74d-f55b-4401-91ad-cd1cf4f47476" />
+
+## Evidencias - MS Transacciones
+
+<img width="826" height="671" alt="imagen" src="https://github.com/user-attachments/assets/2fdeacfa-48d8-4b72-b37f-1fd959b61902" />
 
 # Documentación de Pruebas End-to-End (E2E) con Cypress en Angular
 
