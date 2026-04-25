@@ -32,10 +32,52 @@ El burndown chart es un indicador clave de la salud del sprint. Basado en la gr�
 ---
 
 ## Velocity Chart
+
+
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1a2bb163-a395-42d5-ae32-cd95c53c3e6b" />
 
 
 
 ## Value Chart
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/73605396-52c1-4eec-96df-b075c07b516a" />
+A continuación, se adjunta la gráfica de valor de negocio:
+
+<img width="1030" height="561" alt="imagen" src="https://github.com/user-attachments/assets/5e1bcd02-8ff4-4685-8bb3-ae30d5a59b18" />
+
+## Análisis del Value Chart – Valor de negocio entregado (hasta semana 4)
+
+## Información general
+- **Métrica:** Valor del ingreso acumulado (escala 0–100)
+- **Periodo planificado:** Semana 0 a semana 7
+- **Periodo realmente ejecutado:** Semana 0 a semana 4
+- **Valor máximo alcanzado:** 76% en la semana 4
+- **Estado actual:** El valor restante (24%, desde semana 5 hasta 7) **no se ha podido implementar**.
+
+## Datos reales (hasta semana 4)
+
+| Semana | Valor acumulado | Incremento semanal | Observación |
+|--------|----------------|--------------------|--------------|
+| 0      | 0              | –                  | Inicio       |
+| 1      | 23             | +23                | Implementado |
+| 2      | 41             | +18                | Implementado |
+| 3      | 60             | +19                | Implementado |
+| 4      | 76             | +16                | Implementado |
+| 5      | (86)           | –                  | No implementado |
+| 6      | (94)           | –                  | No implementado |
+| 7      | (100)          | –                  | No implementado |
+
+*Los valores entre paréntesis son los planificados originalmente, no ejecutados.*
+
+## Análisis de lo implementado (semanas 0–4)
+
+### Logros alcanzados
+- **Incremento sostenido alto:** En las primeras 4 semanas se entregaron 76 puntos de valor, con un ritmo promedio de **19 puntos por semana**.
+- **Mayor pico en semana 1:** +23 puntos, indicando un entregable de altísimo valor inmediato.
+- **Cobertura temprana:** A la semana 3 ya se tenía el 60% del valor total planificado. Esto demuestra una excelente priorización y ejecución inicial.
+
+### Patrón de la curva (semanas 0–4)
+La curva es **creciente y ligeramente desacelerada**:
+- Semana 1: 23
+- Semana 2: 18 (mantiene)
+- Semana 3: 19 (se recupera)
+- Semana 4: 16 (baja leve, pero todavía alto)
