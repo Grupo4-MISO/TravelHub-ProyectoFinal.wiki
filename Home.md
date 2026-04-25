@@ -20,6 +20,9 @@ A continuación se van a relacionar los recursos respectivos del primer Sprint d
 - [Flujo trabajo](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 - [Pruebas](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Ejecuci%C3%B3n-pruebas)
 
+## Sprint II - Cierre
+- [Commits-PR](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Commits-%E2%80%90-PR)
+
 # Historico Planeación - Proyecto Final I
 -------------
 ## Primera entrega
