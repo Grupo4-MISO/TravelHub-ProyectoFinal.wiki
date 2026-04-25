@@ -33,10 +33,76 @@ El burndown chart es un indicador clave de la salud del sprint. Basado en la gr�
 
 ## Velocity Chart
 
+A continuación, se adjunta la gráfica del velocity chart:
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1a2bb163-a395-42d5-ae32-cd95c53c3e6b" />
+<img width="874" height="441" alt="imagen" src="https://github.com/user-attachments/assets/f341807a-7ec6-4dce-b311-c5c04bdc1e68" />
 
+## Análisis del Velocity Chart – Semanas 3 y 4
 
+## Contexto general
+- **Proyectado semanal (semanas 1–4):** 16.4 puntos de historia por semana
+- **Proyectado semanal (semanas 5–7):** 14.0 puntos por semana (ajuste a la baja)
+- **Cumplido real:**  
+  - Semana 1: 14.0  
+  - Semana 2: 18.8  
+  - Semana 3: 12.0  
+  - Semana 4: 19.0  
+  - Semanas 5–7: Sin datos (proyectado no ejecutado)
+
+## Análisis específico – Semana 3
+
+### Datos
+- **Proyectado:** 16.4 puntos
+- **Cumplido:** 12.0 puntos
+- **Diferencia:** –4.4 puntos (26.8% por debajo de lo proyectado)
+
+### Interpretación
+
+#### Posibles causas (relacionadas con la retrospectiva anterior)
+- **Estimación sin considerar incertidumbre tecnológica**. Alguna historia de usuario pudo haber escondido complejidades no previstas.
+- **Dejar actividades para última hora**. Si el equipo acumuló tareas para el final de la semana, quizás no se completaron a tiempo.
+- **Aislarse de la dinámica del equipo**. Falta de colaboración que ralentizó el avance.
+- **Cambios sin información al equipo**. Algún requerimiento de última hora o cambio no comunicado desvió el foco.
+
+#### Impacto en el proyecto
+- Con 12 puntos, el equipo quedó por debajo de la línea base necesaria para cumplir el alcance planificado.
+
+---
+
+## Análisis específico – Semana 4
+
+### Datos
+- **Proyectado:** 16.4 puntos
+- **Cumplido:** 19.0 puntos
+- **Diferencia:** +2.6 puntos (15.9% por encima de lo proyectado)
+
+### Interpretación
+La semana 4 es el **mejor desempeño registrado**, superando incluso el pico anterior de 18.8 en semana 2. El equipo demuestra capacidad de reacción y recuperación.
+
+#### Posibles causas
+- **Pair programming y colaboración activa** – Ante la baja de la semana 3, el equipo pudo haber intensificado estas prácticas.
+- **Ayuda cuando se presenta un problema** – Los miembros se apoyaron mutuamente para desbloquear tareas.
+- **Mayor puntualidad en reuniones y aclaración de objetivos** – Se ganó tiempo efectivo.
+- **Demostraciones e integraciones en conjunto** – Se evitaron retrabajos.
+
+#### Relación con la semana 3
+La semana 4 parece una **recuperación compensatoria**. El equipo completó 19 puntos, lo que da un promedio entre semana 3 y 4 de (12+19)/2 = 15.5 puntos, muy cerca del proyectado 16.4. Esto sugiere que la baja de semana 3 no fue estructural, sino un incidente puntual.
+
+#### Impacto en el proyecto
+- La semana 4 permitió alcanzar el **76% de valor de negocio** (como se vio en el Value Chart) justo al final de ese período.
+- El alto velocity en la semana 4 pudo haber consumido capacidad que originalmente se pensaba para las semanas 5–7, explicando por qué después no se pudo continuar.
+
+---
+
+## Comparación entre semana 3 y 4
+
+| Métrica               | Semana 3 | Semana 4 | Variación |
+|-----------------------|----------|----------|------------|
+| Puntos cumplidos      | 12.0     | 19.0     | +7.0       |
+| Vs. proyectado        | -4.4     | +2.6     | +7.0       |
+| Rendimiento relativo  | 73%      | 116%     |            |
+
+---
 
 ## Value Chart
 
