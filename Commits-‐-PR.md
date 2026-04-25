@@ -15,7 +15,7 @@ En el siguiente enlace se ven los contribuyentes de commits a los repositorios:
 
 ### Commits Backend
 
-<img width="973" height="910" alt="imagen" src="https://github.com/user-attachments/assets/2cab03d1-36f5-4f0a-a1ef-b6a0a1dcd500" />
+<img width="947" height="804" alt="imagen" src="https://github.com/user-attachments/assets/fd8de50a-51f8-4ab5-adb7-2da1219f9c97" />
 
 ### Commits Frontend
 
