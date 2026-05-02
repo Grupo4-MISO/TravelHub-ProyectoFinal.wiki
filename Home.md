@@ -10,7 +10,7 @@
 A continuación se van a relacionar los recursos respectivos del primer Sprint de trabajo:
 
 - [Evidencias DevOps](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Evidencias-de-avance-DevOps)
-- [**Cierre Sprint I**](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Cierre-Sprint-I)
+- [Cierre Sprint I](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Cierre-Sprint-I)
 
 ## Sprint II
 
@@ -29,8 +29,9 @@ A continuación se van a relacionar los recursos respectivos del primer Sprint d
 ## Sprint III
 - [Commits-PR](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Commits-y-PRs-%E2%80%90-Sprint-III)
 - [Flujo de trabajo](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Flujo-de-Trabajo-%E2%80%90-Sprint-III)
+- [Evidencias Avance Semana 5](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Evidencias-avance-semana-5)
 
-# Historico Planeación - Proyecto Final I
+# Histórico Planeación - Proyecto Final I
 -------------
 ## Primera entrega
 - [Acta de compromisos](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Acuerdos-de-equipo)
