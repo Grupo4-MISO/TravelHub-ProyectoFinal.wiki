@@ -19,7 +19,7 @@ Al finalizar la semana 5 tenemos un total de 31 puntos de historia de usuario pe
 
 ## Velocity Chart
 
-La semana 5 tenemos una pequeña caída en la velocidad en comparación a los puntos de HU que en promedio esperaríamos para cada semana del Sprint 3. Sin embargo, consideramos que esto es normal (ha ocurrido al inicio de cada sprint) porque las primeras tareas de un grupo de funcionalidades siempre implican algunos pasos y decisiones adicionales para implementar arquitectura básica (crear vistas, modificar el modelo de datos, etc.) que ralentizan un poco el avance desde el punto de vista funciona, pero en las siguientes semanas se vuelve al promedio de velocidad esperado.
+La semana 5 tenemos una pequeña caída en la velocidad en comparación a los puntos de HU que en promedio esperaríamos para cada semana del Sprint 3. Sin embargo, consideramos que esto es normal (ha ocurrido al inicio de cada sprint) porque las primeras tareas de un grupo de funcionalidades siempre implican algunos pasos y decisiones adicionales para implementar arquitectura básica (crear vistas, modificar el modelo de datos, etc.) que ralentizan un poco el avance desde el punto de vista funcional, pero en las siguientes semanas se vuelve al promedio de velocidad esperado.
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/84463c00-a6a0-4b06-b63b-3d157873c149" />
 
