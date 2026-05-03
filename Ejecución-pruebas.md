@@ -39,7 +39,7 @@ Cada componente posee su respectivo archivo de pruebas donde se validan aspectos
 
 La ejecución más reciente de las pruebas muestra los siguientes resultados:
 
-- Archivos de prueba ejecutados: 20
+- Archivos de prueba ejecutados: 23
 - Total de pruebas: 62
 - Pruebas exitosas: 62
 - Pruebas fallidas: 0
@@ -65,7 +65,7 @@ La estrategia de pruebas sigue buenas prácticas de desarrollo, incluyendo:
 
 ## Evidencias de ejecución
 
-<img width="869" height="518" alt="imagen" src="https://github.com/user-attachments/assets/1c3570e5-9788-4548-8603-5fd7ac98d1f5" />
+<img width="839" height="512" alt="imagen" src="https://github.com/user-attachments/assets/9961e86d-f788-4ab3-ad9e-78cc72f5f5fc" />
 
 # Documentación de Pruebas Backend
 
@@ -105,35 +105,34 @@ La estrategia de pruebas implementa buenas prácticas de desarrollo, tales como:
 
 ## Evidencias - MS Inventarios
 
-<img width="701" height="459" alt="imagen" src="https://github.com/user-attachments/assets/380f6f7e-0bcf-4b8f-b4ce-46f008fcc1e6" />
+<img width="707" height="585" alt="imagen" src="https://github.com/user-attachments/assets/262ab622-6920-468b-aabc-b25b16ebdb61" />
 
 ## Evidencias - MS Comentarios
 
-<img width="668" height="255" alt="imagen" src="https://github.com/user-attachments/assets/060dab42-db5d-4037-b566-a85858fcfd21" />
+<img width="649" height="258" alt="imagen" src="https://github.com/user-attachments/assets/84a60f54-c01b-4074-bbf3-fdc7b53a3662" />
 
 ## Evidencias - MS Reservas
 
-<img width="921" height="659" alt="imagen" src="https://github.com/user-attachments/assets/3c81f21d-960f-40b9-999e-e29b7d190e98" />
+<img width="878" height="651" alt="imagen" src="https://github.com/user-attachments/assets/2e0d7737-703b-495d-8ea5-4889e446d8d6" />
 
 ## Evidencias - MS Autorización
 
-<img width="666" height="356" alt="imagen" src="https://github.com/user-attachments/assets/fc44b2ef-3adf-452b-ac31-32d1cb83f70e" />
+<img width="658" height="316" alt="imagen" src="https://github.com/user-attachments/assets/4d81779b-c15c-4b97-818c-cc67fa3f8e3c" />
 
 ## Evidencias - MS Búsquedas
 
-<img width="781" height="500" alt="imagen" src="https://github.com/user-attachments/assets/93fe230c-8fcc-40d3-be20-6da4cdd62dd4" />
+<img width="776" height="488" alt="imagen" src="https://github.com/user-attachments/assets/34cbfb7b-3a69-48ce-b80c-7d31803606db" />
 
 ## Evidencias - MS Clientes
 
-<img width="709" height="409" alt="imagen" src="https://github.com/user-attachments/assets/3cd9cc86-2959-4448-803f-37da30d4bd40" />
+<img width="767" height="460" alt="imagen" src="https://github.com/user-attachments/assets/6c961295-2eba-4d0a-98dd-5dc324b8f45c" />
 
 ## Evidencias - MS Proveedores
-
-<img width="628" height="340" alt="imagen" src="https://github.com/user-attachments/assets/eef9f74d-f55b-4401-91ad-cd1cf4f47476" />
+<img width="671" height="342" alt="imagen" src="https://github.com/user-attachments/assets/40215587-a515-42ed-96f7-7707fd323701" />
 
 ## Evidencias - MS Transacciones
 
-<img width="826" height="671" alt="imagen" src="https://github.com/user-attachments/assets/2fdeacfa-48d8-4b72-b37f-1fd959b61902" />
+<img width="773" height="734" alt="imagen" src="https://github.com/user-attachments/assets/b9d26829-06da-4ad0-815a-d03257c39d10" />
 
 # Documentación de Pruebas End-to-End (E2E) con Cypress en Angular
 
