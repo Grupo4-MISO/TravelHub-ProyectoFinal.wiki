@@ -26,6 +26,4 @@ Para la semana 6 en términos de velocidad, ejecutamos exactamente lo proyecto q
 
 Al finalizar la semana 6 los avances realizados de las tareas comprometidas en el sprint se dieron principalmente en las funcionalidades móviles, culminando las Historias de Usuario relacionadas con ver reservas activas, detalle de una reserva, notificación de cambio de estados, confirmación por email y escaneo de QR para el check-in. 
 
-
-
-
+<img width="1627" height="699" alt="imagen" src="https://github.com/user-attachments/assets/10650e40-9420-4612-9ec7-89f89365b62f" />
