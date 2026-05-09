@@ -19,21 +19,16 @@ Para este sprint, se agregaron dos nuevos repositorios al proyecto:
 
 ### Commits Backend
 
-El historial de commits ha sido filtrado para que corresponda con el periodo de tiempo del Sprint II
-<img width="947" height="804" alt="image" src="https://github.com/user-attachments/assets/55a5a1bc-bf00-4018-9ba4-96174782ffd0" />
-
+<img width="969" height="888" alt="imagen" src="https://github.com/user-attachments/assets/e4482312-cf42-44bf-992f-67f38475895c" />
 
 ### Commits Frontend
 
-El historial de commits ha sido filtrado para que corresponda con el periodo de tiempo del Sprint II
-<img width="947" height="804" alt="image" src="https://github.com/user-attachments/assets/f02f2bd5-322d-4a7a-951f-e0499194ee39" />
+<img width="940" height="871" alt="imagen" src="https://github.com/user-attachments/assets/8de31382-46e2-4392-93a0-4dc46a5e9c22" />
 
 ### Commits aplicación móvil
 
-El historial de commits ha sido filtrado para que corresponda con el periodo de tiempo del Sprint II
-<img width="947" height="804" alt="image" src="https://github.com/user-attachments/assets/18075102-657e-4077-8557-5f19a8aa8645" />
+<img width="958" height="697" alt="imagen" src="https://github.com/user-attachments/assets/c1b2f311-4a32-4933-a1df-c3ff2ca1dba7" />
 
-### Commist aplicación de pagos mock
+### Commits aplicación de pagos mock
 
-El historial de commits ha sido filtrado para que corresponda con el periodo de tiempo del Sprint II
 <img width="947" height="804" alt="image" src="https://github.com/user-attachments/assets/b394a58d-f9e1-4033-a1c0-99e68459ef7e" />
