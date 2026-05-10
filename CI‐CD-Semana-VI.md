@@ -265,3 +265,75 @@ Función actualizada
 ### Evidencias de ejecución
 
 <img width="1197" height="754" alt="imagen" src="https://github.com/user-attachments/assets/6c73cd13-f964-481d-a875-18f296f42b03" />
+
+# Integración Continua (CI) - Aplicación Móvil TravelHub
+Descripción General
+
+El proyecto móvil TravelHub implementa un proceso de Integración Continua (Continuous Integration - CI) utilizando GitHub.
+
+Este proceso automatiza la validación de los tests unitarios de la aplicación móvil cada vez que un desarrollador crea un Pull Request (PR) hacia la rama develop.
+
+El objetivo principal del workflow es:
+
+- Detectar errores antes de fusionar código.
+- Garantizar estabilidad en la rama de desarrollo.
+- Validar automáticamente la integridad de la aplicación.
+- Reducir errores manuales durante integración de funcionalidades.
+
+## Flujo General del Proceso CI
+
+El pipeline se ejecuta automáticamente bajo el siguiente flujo:
+
+```bash
+Desarrollador crea Pull Request
+            ↓
+GitHub detecta PR hacia develop
+            ↓
+GitHub Actions inicia workflow CI
+            ↓
+Se prepara entorno macOS
+            ↓
+Se instala .NET SDK 10
+            ↓
+Se instalan workloads de .NET MAUI
+            ↓
+Se restauran dependencias
+            ↓
+Se ejecutan tests unitarios
+            ↓
+GitHub reporta resultado del pipeline
+```
+
+## Trigger del Workflow
+
+El workflow está configurado para ejecutarse únicamente cuando se crea o actualiza un Pull Request dirigido a la rama:
+
+```YAML
+develop
+```
+
+Configuración utilizada:
+
+```YAML
+on:
+  pull_request:
+    branches:
+      - develop
+```
+
+GitHub ejecutará automáticamente el pipeline de validación. Esto asegura que únicamente código validado pueda integrarse a la rama principal de desarrollo.
+
+## Estructura del Job
+
+El workflow define un job llamado:
+
+```YAML
+unit-tests
+```
+Este job contiene todos los pasos necesarios para:
+
+- Descargar el código.
+- Configurar .NET.
+- Instalar MAUI.
+- Restaurar dependencias.
+- Ejecutar pruebas unitarias.
