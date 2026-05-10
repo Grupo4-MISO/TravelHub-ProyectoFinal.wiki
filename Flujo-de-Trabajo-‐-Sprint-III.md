@@ -53,7 +53,7 @@ Adoptamos el estándar de Versionamiento Semántico (MAJOR.MINOR.PATCH):
 
 ---
 
-## 5. Integración Continua (CI)
+## 5. Integración Continua (CI) Backend y Móvil
 Cada cambio o PR activa un pipeline que incluye:
 * **Compilación del Proyecto**: Verificación de estabilidad y dependencias.
 * **Ejecución de Pruebas Unitarias**: Validación de lógica de negocio.
@@ -193,8 +193,47 @@ jobs:
 
 ```
 
-
-
 El éxito de este pipeline es un requisito obligatorio para la integración definitiva.
 
 <img width="964" height="504" alt="imagen" src="https://github.com/user-attachments/assets/b831e360-eb7d-4902-906e-c02e0230d312" />
+
+Pipeline de configuración para la integración continua de app móvil:
+
+```YAML
+name: Run Mobile App Unit Tests
+
+on:
+  pull_request:
+    branches:
+      - develop
+
+jobs:
+  unit-tests:
+    runs-on: macos-latest
+
+    defaults:
+      run:
+        working-directory: TravelHub/TravelHub.Tests
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Install MAUI workloads
+        run: dotnet workload install maui
+
+      - name: Restore dependencies
+        run: dotnet restore TravelHub.Tests.csproj
+
+      - name: Run unit tests
+        run: dotnet test TravelHub.Tests.csproj --no-restore --verbosity normal 
+```
+
+El éxito de este pipeline es obligatorio para la mezcla de código:
+
+<img width="931" height="361" alt="imagen" src="https://github.com/user-attachments/assets/75dc86a0-468d-4455-9edc-62b41ce160a0" />
