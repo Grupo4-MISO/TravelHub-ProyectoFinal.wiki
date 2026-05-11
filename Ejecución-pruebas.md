@@ -213,3 +213,174 @@ cypress/
 <img width="460" height="361" alt="imagen" src="https://github.com/user-attachments/assets/d6af0053-0120-41f9-8c33-ef2f3e3c1bec" />
 
 <img width="444" height="366" alt="imagen" src="https://github.com/user-attachments/assets/60848c2a-3b24-44a3-baf4-aa0ff1a0d178" />
+
+
+## Documentación de Pruebas Aplicación Móvil
+
+### Introducción
+
+Este documento describe la estrategia de pruebas implementada en la aplicación móvil TravelHub, así como su integración dentro del ciclo de desarrollo. El objetivo de estas pruebas es garantizar la calidad del código, validar el comportamiento de los componentes y servicios, y prevenir errores antes del despliegue a producción.
+
+Las pruebas se dividen en dos categorías principales:
+- **Pruebas Unitarias**: Validan la lógica de negocio en ViewModels y servicios
+- **Pruebas End-to-End (E2E)**: Validan flujos completos de usuario en Android
+
+### Herramientas y Tecnologías
+
+#### Pruebas Unitarias
+- **Framework**: xUnit (.NET)
+- **Mocking**: Moq para aislar dependencias
+- **Ejecución**: Dotnet CLI
+
+Las pruebas unitarias se ejecutan de manera automatizada en el entorno de desarrollo y pueden integrarse fácilmente en pipelines de CI/CD.
+
+#### Pruebas E2E
+- **Framework**: Appium + xUnit
+- **Patrón de Diseño**: Page Object Model (POM)
+- **Plataforma**: Android
+- **Servidor Appium**: Requerido en `http://localhost:4723`
+
+El patrón Page Object Model permite abstraer la lógica de interacción con la interfaz en objetos de página independientes, mejorando la reutilización de código y mantenimiento.
+
+---
+
+### Ejecución de Pruebas Unitarias
+
+#### Comando de Ejecución
+
+Para ejecutar todas las pruebas unitarias desde la raíz del proyecto:
+
+```powershell
+# Desde TravelHub/ (raíz del proyecto)
+dotnet test TravelHub.Tests\TravelHub.Tests.csproj
+```
+
+#### Cobertura
+
+Las pruebas unitarias validan los siguientes componentes críticos:
+
+- **ViewModels**: SearchViewModel, BookingViewModel, AuthViewModel, SettingsViewModel
+- **Servicios de Negocio**: BookingService, AuthService, LocalizationService, MockDataService
+- **Validaciones**: Transformación de datos, mapeo de DTOs, conversión de monedas
+
+#### Estado Actual
+
+Las pruebas unitarias cuentan con una cobertura integral que valida la lógica de negocio principal, permitiendo detectar errores en la capa de aplicación de manera temprana.
+
+---
+
+#### Evidencia de Ejecución de pruebas
+
+<img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184424" src="https://github.com/user-attachments/assets/68a97e6f-9f82-4dc7-8a0c-0ebc9eee6074" />
+
+
+### Ejecución de Pruebas End-to-End (E2E)
+
+#### Introducción a Pruebas E2E
+
+Las pruebas End-to-End validan el comportamiento completo de la aplicación desde la perspectiva del usuario final. Simulan interacciones reales con la interfaz gráfica, verificando que todos los componentes funcionen correctamente de manera integrada.
+
+El objetivo de estas pruebas es:
+- Validar flujos completos de usuario (búsqueda, reserva, configuración)
+- Detectar errores de integración entre componentes UI
+- Garantizar la correcta interacción con controles y navegación
+- Asegurar la calidad desde la perspectiva del usuario final
+
+#### Requisitos Previos
+
+Para ejecutar las pruebas E2E, asegúrese de contar con:
+
+- **Android SDK** configurado y disponible en el PATH
+- **Emulador de Android** ejecutándose (API 30 o superior) o dispositivo Android conectado
+- **Appium Server** ejecutándose en `http://localhost:4723`
+- **.NET 10 SDK** instalado
+
+#### Comando de Ejecución
+
+```powershell
+# Desde TravelHub/ (raíz del proyecto)
+# Ejecutar todas las pruebas E2E
+dotnet test TravelHub.E2E
+
+# Ejecutar una suite de pruebas específica
+dotnet test TravelHub.E2E --filter "FullyQualifiedName~SettingsTests"
+
+# Ejecutar una prueba individual
+dotnet test TravelHub.E2E --filter "FullyQualifiedName~SettingsTests.SettingsPage_DisplaysAllControls"
+```
+
+#### Cobertura de Pruebas E2E
+
+Las pruebas E2E se organizan en cuatro suites funcionales:
+
+| Suite | Cantidad | Estado | Funcionalidades |
+|-------|----------|--------|-----------------|
+| **SettingsTests** | 5 | Funcional | Modo oscuro, tamaño de texto, daltonismo, restaurar predeterminados |
+| **SearchFlowTests** | 4 | En desarrollo | Búsqueda con parámetros, resultados, selección de propiedad |
+| **BookingFlowTests** | 3 | En desarrollo | Flujo de reserva, resumen, confirmación |
+| **AuthFlowTests** | 5 | En desarrollo | Login, registro, validación de credenciales, navegación |
+| **TOTAL** | **17** | - | - |
+
+#### Estado Actual de Ejecución
+
+- **Pruebas Diseñadas**: 17
+- **Pruebas Funcionales**: 5 (SettingsTests)
+- **Pruebas en Desarrollo**: 12 (AuthFlow, SearchFlow, BookingFlow) 
+
+Las pruebas de SettingsTests están completamente operativas y se ejecutan exitosamente, validando la accesibilidad y configuración de la aplicación.
+
+#### Estrategia Incremental de Ejecución
+
+Se implementa una estrategia incremental para garantizar la estabilidad y calidad:
+
+1. **Una Suite Activa**: Solo una suite de pruebas se ejecuta en cada momento
+2. **Validación Completa**: Se requiere que todas las pruebas de la suite pasen antes de activar la siguiente
+3. **Control mediante Skip**: Utiliza atributos `[Fact(Skip="...")]` de xUnit para desactivar suites no preparadas
+4. **Progresión Ordenada**: SettingsTests → SearchFlowTests → BookingFlowTests → AuthFlowTests
+
+#### Estructura del Proyecto E2E
+
+```
+TravelHub.E2E/
+├── Tests/
+│   ├── AuthFlowTests.cs
+│   ├── SearchFlowTests.cs
+│   ├── BookingFlowTests.cs
+│   └── SettingsTests.cs
+├── Pages/
+│   ├── BasePage.cs          # Clase base con métodos comunes
+│   ├── LoginPage.cs
+│   ├── AccountPage.cs
+│   ├── SettingsPage.cs
+│   ├── SearchResultsPage.cs
+│   └── PropertyDetailPage.cs
+├── Drivers/
+│   └── AndroidDriverFactory.cs  # Gestión de driver Appium
+├── Utilities/
+│   ├── AppiumFixture.cs
+│   └── TestDataFactory.cs
+└── appsettings.json
+```
+
+#### Patrones Implementados
+
+- **Page Object Model**: Separación de lógica de interacción en objetos de página
+- **Base Page**: Métodos comunes reutilizables (WaitForPageLoad, EnterText, TapElement)
+- **Test Fixture**: Inicialización y limpieza del driver Appium por prueba
+- **Aislamiento de Datos**: TestDataFactory proporciona datos consistentes
+
+#### Buenas Prácticas Implementadas
+
+- Separación de pruebas por flujo funcional
+- Uso de AutomationIds para identificación confiable de controles
+- Manejo explícito de esperas y asincronía
+- Captura de pantalla y PageSource en caso de fallos
+- Ejecución secuencial e independiente de suites
+- Logs en consola para trazabilidad de ejecución
+- Aislamiento y reproducibilidad de cada prueba
+
+#### Evidencia de Ejecución de pruebas
+
+<img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184432" src="https://github.com/user-attachments/assets/b10bfad9-0074-4081-9481-b72b5162e94f" />
+
+---
