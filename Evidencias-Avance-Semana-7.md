@@ -24,4 +24,18 @@ Al finalizar la semana 7 los avances realizados de las tareas comprometidas en e
 
 <img width="1647" height="722" alt="imagen" src="https://github.com/user-attachments/assets/37ec76a8-5597-4fce-a7ec-4c8ee0285b9b" />
 
+## Release burndown chart
 
+Como se puede observar en el gráfico del Release burndown chart, no queda trabajo pendiente en términos de puntos de historia de usuario (PHU) donde para el sprint III se tenían 42 PHU, se cumplieron todos y al finalizar el proyecto se cumplieron los 108 PHU en total.
+
+<img width="826" height="510" alt="imagen" src="https://github.com/user-attachments/assets/5e21c32f-65be-4005-933b-9efdd6b4c194" />
+
+## Code coverage chart
+
+
+
+### Análisis de cobertura – Sprint II
+
+- Cobertura más alta: Búsquedas con 91%. Muy bien.
+- Promedio general: Aproximadamente 82%. Es un nivel aceptable.
+- La mayoría de los microservicios están entre 80% y 87%, lo que muestra consistencia.
