@@ -205,7 +205,6 @@ cypress/
 
 <img width="435" height="233" alt="imagen" src="https://github.com/user-attachments/assets/4c1a9037-3362-4b7c-b0fe-f8c0a2c97809" />
 
-
 <img width="426" height="203" alt="imagen" src="https://github.com/user-attachments/assets/293caef7-72d4-4c6d-8c21-e9173f5e711d" />
 
 <img width="434" height="362" alt="imagen" src="https://github.com/user-attachments/assets/18ec6720-2050-47d1-8aab-093438b94444" />
@@ -213,6 +212,8 @@ cypress/
 <img width="460" height="361" alt="imagen" src="https://github.com/user-attachments/assets/d6af0053-0120-41f9-8c33-ef2f3e3c1bec" />
 
 <img width="444" height="366" alt="imagen" src="https://github.com/user-attachments/assets/60848c2a-3b24-44a3-baf4-aa0ff1a0d178" />
+
+<img width="499" height="488" alt="imagen" src="https://github.com/user-attachments/assets/af7da41f-a2db-44af-b67a-b1bdb4f2dabf" />
 
 
 ## Documentación de Pruebas Aplicación Móvil
