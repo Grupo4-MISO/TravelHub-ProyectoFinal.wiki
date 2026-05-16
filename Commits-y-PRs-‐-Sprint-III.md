@@ -14,20 +14,20 @@ En el siguiente enlace se ven los contribuyentes de commits a los repositorios:
 - [Commits frontend](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal-FrontEnd/graphs/contributors)
 
 Para este sprint, se agregaron dos nuevos repositorios al proyecto:
-- [Commits aplicación móvil](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal-Movil/commits/main/)
+- [Commits aplicación móvil](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal-Movil/graphs/contributors)
 - [Commits aplicación mock de pagos](https://github.com/Grupo4-MISO/external-payment-provider/commits/main/)
 
 ### Commits Backend
 
-<img width="969" height="888" alt="imagen" src="https://github.com/user-attachments/assets/e4482312-cf42-44bf-992f-67f38475895c" />
+<img width="951" height="793" alt="imagen" src="https://github.com/user-attachments/assets/953de6e5-e022-4e5b-bd55-4996c05ca08c" />
 
 ### Commits Frontend
 
-<img width="940" height="871" alt="imagen" src="https://github.com/user-attachments/assets/8de31382-46e2-4392-93a0-4dc46a5e9c22" />
+<img width="976" height="803" alt="imagen" src="https://github.com/user-attachments/assets/9b727779-0115-47c9-9ec5-79dd93d853d0" />
 
 ### Commits aplicación móvil
 
-<img width="958" height="697" alt="imagen" src="https://github.com/user-attachments/assets/c1b2f311-4a32-4933-a1df-c3ff2ca1dba7" />
+<img width="1076" height="675" alt="imagen" src="https://github.com/user-attachments/assets/afa02a81-9d03-4f08-8208-184933f70192" />
 
 ### Commits aplicación de pagos mock
 
