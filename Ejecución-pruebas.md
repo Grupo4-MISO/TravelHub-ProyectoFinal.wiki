@@ -389,3 +389,217 @@ TravelHub.E2E/
 <img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184432" src="https://github.com/user-attachments/assets/b10bfad9-0074-4081-9481-b72b5162e94f" />
 
 ---
+
+## Documentación Técnica - Flow Monkey Testing con Playwright
+
+## Descripción General
+
+Este script implementa un sistema automatizado de pruebas end-to-end (E2E) sobre una aplicación web Angular utilizando Playwright y Chromium.
+
+El objetivo principal es simular el comportamiento de usuarios reales ejecutando flujos funcionales repetitivos y aleatorios durante un periodo determinado de tiempo, permitiendo detectar:
+
+- Errores JavaScript
+- Problemas de renderizado
+- Fallos de formularios
+- Problemas de navegación SPA
+- Errores de integración frontend/backend
+- Race conditions
+- Fallos en componentes dinámicos
+- Problemas de autocomplete y dependencias entre inputs
+
+---
+
+## Tecnologías utilizadas
+
+- Node.js
+- Playwright
+- Chromium
+- JavaScript
+
+---
+
+## Objetivos del Script
+
+El script automatiza pruebas funcionales sobre la aplicación Angular ejecutando los siguientes flujos:
+
+1. Flujo de búsqueda
+2. Flujo de inicio de sesión
+3. Flujo de registro de usuario
+4. Flujo vista detalle propiedad
+5. Flujo en filtros de reservas en page de hoteles
+6. Flujo de creación y edición de tarifas
+7. Flujo de vista de ingresos de los hoteles
+
+Además:
+
+- Genera screenshots automáticamente
+- Captura errores JavaScript
+- Captura errores de consola
+- Genera reportes JSON y HTML
+- Ejecuta iteraciones durante un tiempo configurable
+
+---
+
+# Configuración General
+
+```js
+const CONFIG = {
+  HEADLESS: false,
+  WAIT: 1200,
+  SCREENSHOTS: true,
+  TEST_DURATION_MINUTES: 2
+};
+```
+
+## Parámetros
+
+### HEADLESS
+
+Define si Chromium se ejecuta visualmente o en segundo plano.
+
+| Valor | Comportamiento |
+|---|---|
+| true | Navegador oculto |
+| false | Navegador visible |
+
+---
+
+### WAIT
+
+Tiempo de espera entre acciones automatizadas.
+
+Unidad: milisegundos.
+
+Ejemplo:
+
+```js
+WAIT: 1200
+```
+
+Significa:
+
+- Espera 1.2 segundos después de ciertas interacciones
+- Permite a Angular renderizar componentes y finalizar requests
+
+---
+
+### SCREENSHOTS
+
+Activa o desactiva la captura automática de pantallas.
+
+---
+
+### TEST_DURATION_MINUTES
+
+Duración total del test.
+
+Ejemplo:
+
+```js
+TEST_DURATION_MINUTES: 2
+```
+
+El sistema ejecutará flujos continuamente durante 2 minutos.
+
+---
+
+## Ejecución Iterativa
+
+El sistema ejecuta múltiples iteraciones:
+
+```js
+while (
+  Date.now() - startTime <
+  TEST_DURATION_MS
+)
+```
+
+Durante el tiempo configurado:
+
+- repite flujos
+- genera variabilidad
+- incrementa cobertura
+
+---
+
+# Reportes Generados
+
+## Reporte JSON
+
+Archivo:
+
+```txt
+flow-report.json
+```
+
+Contiene:
+
+- flujos ejecutados
+- timestamps
+- errores
+- screenshots
+- iteraciones
+
+---
+
+## Reporte HTML
+
+Archivo:
+
+```txt
+flow-report_final.html
+```
+
+Incluye:
+
+- resumen visual
+- errores
+- screenshots
+- métricas de ejecución
+
+---
+
+# Screenshots
+
+Ubicación:
+
+```txt
+/screenshots
+```
+
+Capturas generadas:
+
+- Home
+- Login
+- Registro
+- Búsqueda
+- Resultados
+
+---
+
+# Ejecución del Script
+
+## Instalación
+
+```bash
+npm install -D playwright
+npx playwright install
+```
+
+---
+
+## Ejecución
+
+```bash
+node flow-monkey.js
+```
+
+---
+
+## Evidencias de ejecución
+
+[flow-report_final.html](https://github.com/user-attachments/files/27859658/flow-report_final.html)
+
+## Resultado General
+
+La aplicación presentó un comportamiento estable durante la automatización y soportó correctamente la navegación y ejecución de flujos funcionales. Los errores encontrados no bloquearon la operación del sistema, pero representan oportunidades de mejora en el manejo de estados y autenticación.
