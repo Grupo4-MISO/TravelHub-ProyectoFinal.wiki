@@ -316,9 +316,9 @@ Las pruebas E2E se organizan en cuatro suites funcionales:
 | Suite | Cantidad | Estado | Funcionalidades |
 |-------|----------|--------|-----------------|
 | **SettingsTests** | 5 | Funcional | Modo oscuro, tamaño de texto, daltonismo, restaurar predeterminados |
-| **SearchFlowTests** | 4 | En desarrollo | Búsqueda con parámetros, resultados, selección de propiedad |
-| **BookingFlowTests** | 3 | En desarrollo | Flujo de reserva, resumen, confirmación |
-| **AuthFlowTests** | 5 | En desarrollo | Login, registro, validación de credenciales, navegación |
+| **SearchFlowTests** | 4 | Funcional | Búsqueda con parámetros, resultados, selección de propiedad |
+| **BookingFlowTests** | 3 | Funcional | Flujo de reserva, resumen, confirmación |
+| **AuthFlowTests** | 5 | Fucional | Login, registro, validación de credenciales, navegación |
 | **TOTAL** | **17** | - | - |
 
 #### Estado Actual de Ejecución
