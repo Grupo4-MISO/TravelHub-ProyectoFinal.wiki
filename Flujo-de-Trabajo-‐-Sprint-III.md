@@ -190,9 +190,9 @@ jobs:
 
 El éxito de este pipeline es un requisito obligatorio para la integración definitiva.
 
-<img width="964" height="504" alt="imagen" src="https://github.com/user-attachments/assets/b831e360-eb7d-4902-906e-c02e0230d312" />
+<img width="904" height="514" alt="imagen" src="https://github.com/user-attachments/assets/bbaca3e0-ca2b-4a27-99cd-be81b7952c9c" />
 
-Pipeline de configuración para la integración continua de app móvil:
+## Pipeline de configuración para la integración continua de app móvil:
 
 ```YAML
 name: Run Mobile App Unit Tests
