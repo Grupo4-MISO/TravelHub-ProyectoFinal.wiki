@@ -217,6 +217,9 @@ cypress/
 
 <img width="478" height="517" alt="imagen" src="https://github.com/user-attachments/assets/03900560-641e-4593-acb6-4207d35456ba" />
 
+<img width="442" height="305" alt="imagen" src="https://github.com/user-attachments/assets/01323ec2-b469-4176-b83e-e7de087e6eae" />
+
+
 ## Documentación de Pruebas Aplicación Móvil
 
 ### Introducción
