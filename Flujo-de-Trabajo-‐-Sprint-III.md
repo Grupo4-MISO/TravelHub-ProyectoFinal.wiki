@@ -190,7 +190,7 @@ jobs:
 
 El éxito de este pipeline es un requisito obligatorio para la integración definitiva.
 
-<img width="904" height="514" alt="imagen" src="https://github.com/user-attachments/assets/bbaca3e0-ca2b-4a27-99cd-be81b7952c9c" />
+<img width="904" height="514" alt="imagen" src="https://github.com/user-attachments/assets/dc11ce97-d0db-4d81-b51d-49d8f87187cf" />
 
 ## Pipeline de configuración para la integración continua de app móvil:
 
