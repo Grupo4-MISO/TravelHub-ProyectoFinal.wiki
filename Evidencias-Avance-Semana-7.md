@@ -32,10 +32,10 @@ Como se puede observar en el gráfico del Release burndown chart, no queda traba
 
 ## Code coverage chart
 
-
+<img width="730" height="404" alt="imagen" src="https://github.com/user-attachments/assets/c96458ec-fdf9-429f-8cd4-17aca6d5a98e" />
 
 ### Análisis de cobertura – Sprint II
 
 - Cobertura más alta: Búsquedas con 91%. Muy bien.
 - Promedio general: Aproximadamente 82%. Es un nivel aceptable.
-- La mayoría de los microservicios están entre 80% y 87%, lo que muestra consistencia.
+- La mayoría de los microservicios tiene cobertura mayor al 70%, lo que muestra consistencia.
