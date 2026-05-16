@@ -73,10 +73,6 @@ jobs:
   python-validate-and-test:
     name: Validate and Test (${{ matrix.service.name }})
     runs-on: ubuntu-latest
-    env:
-      SQLALCHEMY_DATABASE_URI: 'sqlite:///:memory:'
-      SQLALCHEMY_TRACK_MODIFICATIONS: "false"
-      DATABASE_URL: 'sqlite:///:memory:'
     strategy:
       fail-fast: false
       matrix:
@@ -99,14 +95,14 @@ jobs:
           - name: proveedoresapp
             path: proveedoresapp
             tests_path: tests
-          - name: transaccionesapp
-            path: transaccionesapp
-            tests_path: tests
           - name: clientesapp
             path: clientesapp
             tests_path: tests
-          - name: proveedoresapp
-            path: proveedoresapp
+          - name: transaccionesapp
+            path: transaccionesapp
+            tests_path: tests
+          - name: tarifasapp
+            path: tarifasapp
             tests_path: tests
 
     steps:
@@ -129,10 +125,10 @@ jobs:
         run: python -m compileall ${{ matrix.service.path }}
 
       - name: Run unit tests
-        working-directory: ${{ github.workspace }}
+        working-directory: ${{ matrix.service.path }}
         env:
-          PYTHONPATH: ${{ matrix.service.path }}
-        run: pytest -q ${{ matrix.service.path }}/${{ matrix.service.tests_path }}
+          PYTHONPATH: .
+        run: pytest ${{ matrix.service.tests_path }} -v
 
   docker-build:
     name: Docker Build (${{ matrix.service.name }})
@@ -153,13 +149,13 @@ jobs:
             path: autenticadorapp
           - name: proveedoresapp
             path: proveedoresapp
-          - name: transaccionesapp
-            path: transaccionesapp
           - name: clientesapp
             path: clientesapp
-          - name: proveedoresapp
-            path: proveedoresapp
-            
+          - name: transaccionesapp
+            path: transaccionesapp
+          - name: tarifasapp
+            path: tarifasapp
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -190,7 +186,6 @@ jobs:
           fi
 
           echo "All required jobs passed."
-
 ```
 
 El éxito de este pipeline es un requisito obligatorio para la integración definitiva.
