@@ -440,14 +440,14 @@ Además:
 
 ---
 
-# Configuración General
+## Configuración General
 
 ```js
 const CONFIG = {
   HEADLESS: false,
   WAIT: 1200,
   SCREENSHOTS: true,
-  TEST_DURATION_MINUTES: 2
+  TEST_DURATION_MINUTES: 20
 };
 ```
 
@@ -496,7 +496,7 @@ Duración total del test.
 Ejemplo:
 
 ```js
-TEST_DURATION_MINUTES: 2
+TEST_DURATION_MINUTES: 20
 ```
 
 El sistema ejecutará flujos continuamente durante 2 minutos.
