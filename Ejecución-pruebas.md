@@ -134,6 +134,10 @@ La estrategia de pruebas implementa buenas prácticas de desarrollo, tales como:
 
 <img width="773" height="734" alt="imagen" src="https://github.com/user-attachments/assets/b9d26829-06da-4ad0-815a-d03257c39d10" />
 
+## Evidencias - MS Tarifas
+
+<img width="706" height="323" alt="imagen" src="https://github.com/user-attachments/assets/17250e21-4d48-4c4b-948e-b131af3c4ca3" />
+
 # Documentación de Pruebas End-to-End (E2E) con Cypress en Angular
 
 ## Introducción
