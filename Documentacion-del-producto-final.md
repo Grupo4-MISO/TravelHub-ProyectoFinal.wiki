@@ -1760,61 +1760,7 @@ Ve a la pestaña **«Configuración»** en el menú inferior.
 
 ---
 
-## 12. Cuentas de prueba
-
-### 12.1. Usuarios genéricos
-
-| Email | Contraseña | Rol |
-|---|---|---|
-| `usuario_prueba@gmail.com` | `usuario` | Viajero |
-| `alojamiento_prueba@gmail.com` | `alojamiento` | Alojamiento (Proveedor) |
-
-### 12.2. Usuarios multi-rol
-
-**Viajeros (TRAVELER)** — Contraseña: `12345`
-
-| Email |
-|---|
-| `usuario1@example.com` |
-| `usuario2@example.com` |
-| `usuario3@example.com` |
-| `usuario4@example.com` |
-| `usuario5@example.com` |
-| `usuario6@example.com` |
-| `usuario7@example.com` |
-| `usuario8@example.com` |
-| `usuario9@example.com` |
-| `usuario10@example.com` |
-| `usuario11@example.com` |
-| `usuario12@example.com` |
-| `usuario13@example.com` |
-| `usuario14@example.com` |
-| `usuario15@example.com` |
-| `usuario16@example.com` |
-| `usuario17@example.com` |
-| `usuario18@example.com` |
-| `usuario19@example.com` |
-| `usuario20@example.com` |
-
-**Alojamientos (ACCOMODATION)** — Contraseña: `12345`
-
-| Email |
-|---|
-| `alojamiento1@example.com` |
-| `alojamiento2@example.com` |
-| `alojamiento3@example.com` |
-| `alojamiento4@example.com` |
-| `alojamiento5@example.com` |
-| `alojamiento6@example.com` |
-| `alojamiento7@example.com` |
-| `alojamiento8@example.com` |
-| `alojamiento9@example.com` |
-| `alojamiento10@example.com` |
-| `alojamiento11@example.com` |
-
----
-
-## 13. Preguntas frecuentes
+## 12. Preguntas frecuentes
 
 **¿Necesito crear una cuenta para buscar hospedajes?**
 No. Puedes buscar hospedajes y ver el detalle sin haber iniciado sesión. Solo necesitas una cuenta para reservar y pagar.
