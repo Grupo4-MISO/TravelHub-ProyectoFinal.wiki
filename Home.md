@@ -47,6 +47,7 @@ A continuación se van a relacionar los recursos respectivos del primer Sprint d
 - [Evidencias Avance Semana 7](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Evidencias-Avance-Semana-7)
 - [CI-CD](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/CI%E2%80%90CD-Semana-VI)
 - [Pruebas](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Ejecuci%C3%B3n-pruebas)
+- [Documentacion](https://github.com/Grupo4-MISO/TravelHub-ProyectoFinal/wiki/Documentacion-del-producto-final)
 
 # Histórico Planeación - Proyecto Final I
 -------------
