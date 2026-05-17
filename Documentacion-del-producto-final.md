@@ -2,8 +2,6 @@
 
 ## Documentación técnica del producto
 
-# Documentación Técnica — TravelHub
-
 ## Tabla de Contenidos
 
 1. [Resumen Ejecutivo Técnico](#1-resumen-ejecutivo-técnico)
