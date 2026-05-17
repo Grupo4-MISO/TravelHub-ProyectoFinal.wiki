@@ -1117,3 +1117,735 @@ proyecto/
 
 ---
 ## Instructivo de usuario para el uso del producto
+
+## Tabla de Contenidos
+
+1. [Introducción](#1-introducción)
+2. [Primeros pasos](#2-primeros-pasos)
+3. [Navegación general](#3-navegación-general)
+4. [Buscar hospedajes](#4-buscar-hospedajes)
+5. [Explorar un hospedaje](#5-explorar-un-hospedaje)
+6. [Reservar un hospedaje (Web)](#6-reservar-un-hospedaje-web)
+7. [Reservar un hospedaje (Móvil)](#7-reservar-un-hospedaje-móvil)
+8. [Gestionar reservas](#8-gestionar-reservas)
+9. [Panel del proveedor (Web)](#9-panel-del-proveedor-web)
+10. [Perfil y configuración (Móvil)](#10-perfil-y-configuración-móvil)
+11. [Solución de problemas comunes](#11-solución-de-problemas-comunes)
+12. [Cuentas de prueba](#12-cuentas-de-prueba)
+13. [Preguntas frecuentes](#13-preguntas-frecuentes)
+
+---
+
+## 1. Introducción
+
+**TravelHub** es una plataforma de reserva de hospedajes que conecta viajeros con proveedores de alojamiento en **6 países de Latinoamérica**: Argentina, Chile, Colombia, Ecuador, México y Perú.
+
+### Cómo acceder
+
+| Plataforma | URL / Descarga |
+|---|---|
+| 🖥️ **Web** | `https://dpyrs6tuvj15e.cloudfront.net` |
+| 📱 **Android** | Descarga la app TravelHub desde Google Play (APK) |
+| 📱 **iOS** | Descarga la app TravelHub desde App Store |
+
+### Requisitos técnicos
+
+- **Web**: Navegador moderno (Chrome 90+, Firefox 88+, Edge 90+, Safari 14+)
+- **Móvil**: Android 5.0+ (API 21) o iOS 15.0+
+- **Conexión a internet** estable
+
+---
+
+## 2. Primeros pasos
+
+### 2.1. Crear una cuenta
+
+Puedes registrarte como **Viajero** o como **Proveedor**.
+
+#### 🖥️ Web
+
+1. Haz clic en **«Crear Cuenta»** en la esquina superior derecha.
+2. Se abrirá la página `/auth/create` con dos opciones: **«Viajero»** y **«Proveedor»**.
+3. Selecciona el tipo de cuenta que deseas crear.
+
+#### 📱 Móvil
+
+1. Ve a la pestaña **«Mi Cuenta»** en el menú inferior.
+2. Toca el enlace **«Regístrate»** debajo del formulario de inicio de sesión.
+
+---
+
+#### Formulario de Viajero
+
+| Campo | Descripción | Ejemplo |
+|---|---|---|
+| Número de documento | Identificación oficial | 502356897 |
+| Nombre | Nombres | Juan |
+| Apellido | Apellidos | Pérez |
+| Correo | Correo electrónico válido | juan@micorreo.com |
+| Género | Selecciona una opción | Masculino / Femenino / Otro |
+| Teléfono | Número de contacto | 3001234567 |
+| Contraseña | Mínimo 8 caracteres | ******** |
+| Dirección | Calle, ciudad, estado, país, código postal | Calle 123 #45-67, Bogotá, Colombia |
+
+Todos los campos marcados con asterisco son obligatorios. La dirección incluye:
+- **Línea 1**: Calle y número (ej. "Calle 123")
+- **Línea 2**: Información adicional opcional (ej. "Apt 456")
+- **Ciudad**: Selecciona del listado o escribe manualmente
+- **Estado/Departamento**: Selecciona del listado o escribe manualmente
+- **País**: Se completa automáticamente
+- **Código postal**: ej. 12345
+
+4. Haz clic en **«Crear mi cuenta»**.
+5. Si todo es correcto, verás el mensaje "Traveler creado correctamente" y serás redirigido a la página de inicio de sesión.
+
+---
+
+#### Formulario de Proveedor
+
+| Campo | Descripción | Ejemplo |
+|---|---|---|
+| Nombre de la empresa | Nombre comercial del hospedaje | Hoteles Andinos SAS |
+| Número de documento | NIT, CUIT, RFC, RUC | 900123456 |
+| Nombre del administrador | Nombre del encargado | Juan |
+| Apellido del administrador | Apellido del encargado | Pérez |
+| Correo del administrador | Correo electrónico | juan@micorreo.com |
+| Contraseña | Mínimo 8 caracteres | ******** |
+| Teléfono del administrador | Número de contacto | 3001234567 |
+| Dirección | Mismos campos que viajero | Misma dirección |
+
+4. Haz clic en **«Crear mi cuenta»**.
+5. Si todo es correcto, verás el mensaje "Proveedor creado correctamente" y serás redirigido a la página de inicio de sesión.
+
+---
+
+### 2.2. Iniciar sesión
+
+#### 🖥️ Web
+
+1. Haz clic en **«Iniciar sesión»** en la esquina superior derecha.
+2. Completa los campos:
+   - **Email**: tu correo electrónico
+   - **Contraseña**: tu contraseña
+3. Haz clic en **«Iniciar sesión»**.
+4. Si los datos son correctos, serás redirigido a la página principal.
+5. Si el usuario o la contraseña son incorrectos, verás el mensaje **«Usuario o contraseña incorrectos»** en rojo.
+
+#### 📱 Móvil
+
+1. Ve a la pestaña **«Mi Cuenta»**.
+2. Completa los campos de **Email** y **Contraseña**.
+3. Toca **«Iniciar Sesión»**.
+4. La sesión se guarda automáticamente entre reinicios de la app.
+
+---
+
+### 2.3. Cerrar sesión
+
+#### 🖥️ Web
+
+1. Haz clic en tu nombre de usuario en la esquina superior derecha.
+2. Selecciona **«Cerrar Sesión»** del menú desplegable.
+3. Verás el mensaje "Sesión cerrada correctamente".
+
+#### 📱 Móvil
+
+1. Ve a la pestaña **«Mi Cuenta»** (debes estar logueado).
+2. Toca **«Cerrar Sesión»**.
+3. La app volverá a la vista de inicio de sesión.
+
+---
+
+## 3. Navegación general
+
+### 3.1. 🖥️ Barra de navegación (Web)
+
+La barra superior contiene:
+
+| Elemento | Descripción |
+|---|---|
+| **Logo TravelHub** | Haz clic para ir a la página principal |
+| **Buscar** | Enlace a la barra de búsqueda |
+| **Ofertas** | Hospedajes destacados (visible para viajeros) |
+| **Reservas** | Tus reservas activas (visible para viajeros) |
+| **Ayuda** | Página de ayuda con cuentas de prueba |
+| **Selector de país** | 🇨🇴 Lista desplegable de países — cambia el país de búsqueda |
+| **Selector de moneda** | 💰 Lista desplegable de monedas — cambia la moneda de precios |
+| **Selector de idioma** | **ES** / **EN** — cambia el idioma de la interfaz |
+| **Iniciar sesión** | Botón para iniciar sesión (cuando no estás autenticado) |
+| **Crear Cuenta** | Botón para registrarse (cuando no estás autenticado) |
+| **Menú de usuario** | Tu nombre con opciones: Configuración, Cerrar Sesión (cuando estás autenticado) |
+
+**Para proveedores**, la barra muestra enlaces adicionales:
+- **Habitaciones**: Gestionar habitaciones del hotel
+- **Reservas**: Gestionar reservas del hotel
+- **Tarifas**: Administrar tarifas y descuentos
+- **Facturación**: Ver reportes de ingresos
+
+### 3.2. 📱 Menú inferior (Móvil)
+
+| Pestaña | Icono | Descripción |
+|---|---|---|
+| **Buscar** | 🔍 | Página de inicio con búsqueda y promociones |
+| **Reservas** | 📋 | Lista de tus reservas activas |
+| **Mi Cuenta** | 👤 | Perfil, inicio de sesión o registro |
+| **Configuración** | ⚙️ | Accesibilidad (modo oscuro, daltonismo, tamaño texto) |
+
+### 3.3. Selector de país, moneda e idioma
+
+- **País**: Al cambiar de país, se actualizan las ciudades disponibles en la búsqueda y los hospedajes populares en la página principal.
+- **Moneda**: Los precios se muestran en la moneda seleccionada (COP, USD, PEN, MXN, CLP, ARS).
+- **Idioma**: La interfaz se muestra en español (ES) o inglés (EN).
+
+---
+
+## 4. Buscar hospedajes
+
+### 4.1. 🖥️ Búsqueda rápida (Web)
+
+En la página principal verás el formulario de búsqueda con 4 campos:
+
+1. **Destino**: Empieza a escribir el nombre de una ciudad. Aparecerá un menú desplegable con sugerencias. Selecciona una ciudad de la lista.
+2. **Check-In**: Selecciona la fecha de entrada haciendo clic en el campo.
+3. **Check-Out**: Selecciona la fecha de salida.
+4. **Huéspedes**: Ingresa el número de personas (mínimo 1).
+
+> **Validación**: Si la fecha de salida es anterior o igual a la fecha de entrada, verás el mensaje "La fecha de salida debe ser posterior al check-in".
+
+5. Haz clic en **«Buscar»**. El botón mostrará **«Buscando...»** mientras se procesa la búsqueda.
+
+### 4.2. 📱 Búsqueda rápida (Móvil)
+
+En la pantalla de inicio:
+
+1. Verás un **carrusel** de imágenes promocionales.
+2. En la sección de búsqueda:
+   - **Ciudad**: Toca el selector para elegir una ciudad del listado.
+   - **Check-In**: Toca para seleccionar fecha (formato dd/MM/yyyy).
+   - **Check-Out**: Toca para seleccionar fecha.
+   - **Huéspedes**: Toca el resumen (ej. "2 adultos, 1 niño, 1 habitación") para configurar:
+     - **Adultos**: Botones + / -
+     - **Niños**: Botones + / -
+     - **Habitaciones**: Botones + / -
+3. Toca **«Buscar»**.
+
+### 4.3. Resultados de búsqueda
+
+Los resultados se muestran como tarjetas con la siguiente información:
+
+| Elemento | Descripción |
+|---|---|
+| **Imagen** | Fotografía del hospedaje |
+| **Nombre** | Nombre del hotel o alojamiento |
+| **Ubicación** | Ciudad y país |
+| **Capacidad** | Número de personas que admite (ej. "2 persona(s)") |
+| **Descripción** | Breve descripción de la habitación |
+| **Rating** | Estrellas de calificación (1-5) + valor numérico |
+| **Reseñas** | Número de opiniones de usuarios (ej. "(12 reseñas)") |
+| **Precio** | Costo por noche en la moneda seleccionada |
+| **Botón Ver detalle** | Para ver la información completa del hospedaje |
+
+> **Contador**: En la parte superior verás "X Alojamientos encontrados".
+> Si no hay resultados, aparecerá el mensaje **"No se encontraron hospedajes disponibles"**.
+
+#### 📱 Filtros y ordenamiento (Móvil)
+
+En la pantalla de resultados puedes:
+
+1. **Filtrar**: Toca **«Filtros»** para ajustar:
+   - **Precio máximo**: Desliza el control para definir el tope.
+   - **Calificación mínima**: Desliza para exigir un rating mínimo.
+   - Toca **«Aplicar»** o **«Limpiar»** para resetear.
+2. **Ordenar**: Usa el selector de ordenamiento (ej. por precio, rating).
+
+---
+
+## 5. Explorar un hospedaje
+
+### 5.1. 🖥️ Vista web
+
+Al hacer clic en **«Ver detalle»** desde los resultados o desde la página principal, se abre la página de detalle con dos columnas:
+
+**Columna izquierda**:
+
+1. **Galería de imágenes**: 
+   - Una imagen grande principal.
+   - Miniaturas debajo. Haz clic en una miniatura para verla en grande.
+2. **Opiniones de usuarios**: 
+   - Título: "Opiniones de usuarios"
+   - Cada opinión muestra: nombre del usuario, calificación en estrellas y comentario.
+   - Si no hay opiniones: "Este hospedaje aún no tiene opiniones."
+3. **Amenidades**: 
+   - Título: "Amenidades"
+   - Lista de servicios disponibles (WiFi, Desayuno, Piscina, Gimnasio, etc.) con iconos.
+
+**Columna derecha**:
+
+4. **Información general**:
+   - **Nombre** del hospedaje (título grande).
+   - **Ubicación**: "ciudad, país".
+   - **Rating**: estrellas + valor numérico + "(X reseñas)".
+   - **Descripción**: Texto completo del hospedaje.
+   - **Dirección**: Calle y coordenadas.
+5. **Mapa de ubicación**:
+   - Mapa interactivo de OpenStreetMap con un marcador en la ubicación.
+   - Enlace "Abrir mapa en nueva pestaña".
+
+**Debajo de las columnas**:
+
+6. **Disponibilidad seleccionada**: Muestra las fechas de check-in, check-out y capacidad que elegiste.
+7. **Habitaciones disponibles**: Cada habitación muestra:
+   - Imagen, descripción, código, capacidad.
+   - **Tarifa vigente**: Si hay una tarifa especial aplicada, se muestra su nombre.
+   - **Precio**: Con descuento aplicado (precio original tachado + precio final en verde) o sin descuento.
+   - Botón **«Reservar ahora»**.
+
+### 5.2. 📱 Vista móvil
+
+1. **Galería de fotos**: Desliza horizontalmente para ver las imágenes.
+2. **Información principal**: Nombre, dirección, rating (estrellas + número), precio desde.
+3. **Descripción**: Texto completo del hospedaje.
+4. **Amenidades**: Lista con iconos de servicios disponibles.
+5. **Mapa**: Muestra la ubicación con un pin. Puedes interactuar con el mapa.
+6. **Comentarios**: Opiniones de otros usuarios con calificación y texto.
+7. **Botón «Elegir habitación»**: Al tocarlo, pasas a la selección de habitaciones.
+
+---
+
+## 6. Reservar un hospedaje (Web)
+
+### 6.1. Seleccionar habitación y pagar
+
+1. En la página de detalle, haz clic en **«Reservar ahora»** en la habitación deseada.
+2. Si no has iniciado sesión, serás redirigido a la página de inicio de sesión. Después de iniciar sesión, serás devuelto al proceso de pago.
+3. Se abrirá la página de pago con tres secciones:
+
+### 6.2. Resumen de Reserva
+
+Se muestran los datos de tu reserva:
+
+| Dato | Valor |
+|---|---|
+| Hospedaje | Nombre del hotel |
+| Propiedad ID | Identificador |
+| Habitación | Descripción de la habitación |
+| Habitación ID | Identificador |
+| País | País del hospedaje |
+| Personas | Número de huéspedes |
+| Check-In | Fecha de entrada |
+| Check-Out | Fecha de salida |
+| Precio por noche | Costo por noche en la moneda seleccionada |
+
+### 6.3. Tarifa de la Reserva
+
+Se calcula automáticamente el desglose de costos:
+
+| Concepto | Descripción |
+|---|---|
+| Precio por noche | Valor base de la habitación |
+| Noches | Total de noches de la estancia |
+| Precio base | Subtotal (precio × noches) |
+| Descuento | 10% de descuento aplicado automáticamente |
+| Impuestos | Impuestos calculados |
+| **Total a pagar** | **Monto final** (destacado) |
+
+### 6.4. Método de Pago
+
+1. Se cargan los proveedores de pago disponibles.
+2. Selecciona un método de pago haciendo clic en el logo o nombre del proveedor.
+3. Si no hay proveedores disponibles, verás "No hay métodos de pago disponibles en este momento."
+4. Haz clic en **«Confirmar Reserva»**.
+5. El botón mostrará **«Procesando pago...»** mientras se procesa.
+6. Se abrirá una nueva pestaña con la página de pago del proveedor externo.
+7. Completa el pago en la página del proveedor.
+8. Serás redirigido automáticamente a la página principal de TravelHub.
+
+---
+
+## 7. Reservar un hospedaje (Móvil)
+
+El flujo de reserva en la app móvil consta de **6 pasos**:
+
+### Paso 1: Seleccionar habitación
+
+1. Desde el detalle del hospedaje, toca **«Elegir habitación»**.
+2. Verás la lista de habitaciones disponibles con imagen, descripción, capacidad y precio.
+3. Toca **«Seleccionar»** en la habitación deseada.
+4. Toca **«Reservar»** para continuar.
+
+### Paso 2: Datos del viajero
+
+1. Completa o verifica tus datos personales:
+   - **Nombre** y **Apellido**
+   - **Email**
+   - **Teléfono** (con código de país)
+   - **Documento** de identidad
+2. Toca **«Continuar»**.
+
+### Paso 3: Resumen de reserva
+
+1. Revisa el resumen completo:
+   - **Propiedad**: Nombre y ubicación
+   - **Fechas**: Check-In y Check-Out
+   - **Noches**: Número de noches
+   - **Viajero**: Tus datos personales
+   - **Precio**: Detalle (precio por noche × noches = total)
+2. Marca el **CheckBox** de **«Acepto los términos y condiciones»**.
+3. Toca **«Reservar ahora»**.
+
+### Paso 4: Confirmación
+
+1. Verás una pantalla con:
+   - ✅ **Check verde**: "¡Reserva confirmada!"
+   - **Código de reserva** único (número destacado)
+   - **Detalles**: Hotel, habitación, Check-In, Check-Out, precio total
+2. Toca **«Realizar pago»** para ir al pago, o **«Ir al inicio»** para volver.
+
+### Paso 5: Pago
+
+1. Selecciona un **medio de pago** de la lista de proveedores disponibles.
+2. Confirma el **total a pagar**.
+3. Toca el botón de pago para completar la transacción.
+
+---
+
+## 8. Gestionar reservas
+
+### 8.1. 🖥️ Ver reservas (Web)
+
+1. Haz clic en **«Reservas»** en la barra de navegación.
+2. Se muestra una tabla con tus reservas: ID Reserva, Hotel, Check-In, Check-Out.
+3. Haz clic en una fila para ver el **detalle** de la reserva en un panel lateral (offcanvas):
+   - Código, Hotel (nombre + dirección + país), Fechas, Valor (si aplica), Estado
+   - Si la reserva está **confirmada**, se muestra un **código QR** para hacer check-in.
+
+### 8.2. 📱 Ver reservas (Móvil)
+
+1. Toca la pestaña **«Reservas»** en el menú inferior.
+2. Verás la lista de tus reservas activas. Cada una muestra:
+   - Imagen del hotel, nombre, ciudad
+   - **Código de reserva**
+   - **Estado** con badge de color:
+     - 🟡 **Pendiente** (amarillo)
+     - 🟢 **Confirmada** (verde)
+     - 🔵 **Completada** (azul)
+   - Fechas de Check-In y Check-Out
+3. Toca una reserva para ver el **detalle completo**.
+
+### 8.3. Cancelar una reserva
+
+#### 🖥️ Web
+
+1. En el panel de detalle de la reserva (offcanvas), haz clic en **«Cancelar Reserva»**.
+2. Se abrirá un modal de confirmación: "¿Está seguro de que desea cancelar la reserva X? Esta acción no es reversible".
+3. Haz clic en **«Cancelar Reserva»** (botón rojo) para confirmar.
+4. La reserva será cancelada y el estado se actualizará.
+
+#### 📱 Móvil
+
+1. En la pantalla de detalle de la reserva, toca **«Cancelar»** (visible solo si la reserva es cancelable).
+2. Confirma la cancelación.
+
+### 8.4. Hacer check-in con código QR
+
+#### 🖥️ Web
+
+1. Accede a la URL: `https://.../check-in/{ID_RESERVA}`
+2. Si no has iniciado sesión, serás redirigido al login. Después de iniciar sesión, serás devuelto al check-in.
+3. El sistema validará la reserva:
+   - ✅ **"Check-In Confirmado"** con código de reserva y detalles.
+   - ❌ **"Error en el Check-In"** con mensaje de error.
+
+#### 📱 Móvil (Escáner QR)
+
+1. Desde la lista de reservas, toca **«Hacer Check-In»** en la reserva correspondiente.
+2. Se abrirá la cámara con la instrucción: **"Apunta la cámara al código QR para hacer check-in"**.
+3. Escanea el código QR que te proporciona el hotel.
+4. Si el escaneo es exitoso, se procesará el check-in automáticamente.
+5. Toca **«Cancelar»** para volver sin escanear.
+
+---
+
+## 9. Panel del proveedor (Web)
+
+Esta sección es para usuarios con rol **Alojamiento (ACCOMODATION)**. Al iniciar sesión, la barra de navegación muestra enlaces adicionales.
+
+### 9.1. Acceder al panel
+
+Una vez que inicias sesión como proveedor, en la barra de navegación verás:
+
+- **Habitaciones**: Gestiona las habitaciones de tu hotel.
+- **Reservas**: Revisa y administra las reservas.
+- **Tarifas**: Crea y edita tarifas y descuentos.
+- **Facturación**: Consulta los ingresos generados.
+
+### 9.2. Gestionar habitaciones
+
+1. Haz clic en **«Habitaciones»** en la barra de navegación (se abre `/booking?mode=rooms`).
+2. Verás una tabla con: ID, Tipo de Habitación, Capacidad, Precio, y las reservas asociadas.
+3. Cada fila muestra las reservas vinculadas a esa habitación con su ID público, Check-In y Check-Out.
+
+### 9.3. Ver y gestionar reservas del hotel
+
+1. Haz clic en **«Reservas»** en la barra de navegación (se abre `/booking?mode=reservations`).
+2. Verás una tabla con todas las reservas: ID, ID Habitación, Valor, Fechas, Estado.
+3. Las filas son clickeables. Al hacer clic se abre un panel lateral (offcanvas) con el detalle completo.
+
+**Confirmar una reserva**:
+1. En el panel de detalle, busca reservas con estado **"pendiente"**.
+2. Haz clic en **«Confirmar Reserva»** (botón verde).
+3. En el modal de confirmación, haz clic en **«Confirmar»**.
+4. La reserva pasará a estado **"confirmada"** y se generará un **código QR** para check-in.
+
+**Revocar una reserva**:
+1. En el panel de detalle, haz clic en **«Revocar Reserva»** (botón amarillo).
+2. En el modal de confirmación, haz clic en **«Revocar»**.
+
+**Generar QR de check-in**:
+- Cuando una reserva está **confirmada**, el panel de detalle muestra automáticamente un **código QR** que el viajero puede escanear desde la app móvil para hacer check-in.
+
+### 9.4. Filtrar reservas
+
+1. Haz clic en **«Buscar Reservas»** en la parte superior.
+2. Se abre un panel de filtros con los siguientes campos:
+   - **Código de Reserva**: Busca por ID público.
+   - **Habitación**: Filtra por tipo de habitación.
+   - **Fecha Check-In**: Rango de fecha de entrada.
+   - **Fecha Check-Out**: Rango de fecha de salida.
+   - **Correo Usuario**: Email del huésped.
+   - **Estado reserva**: Selecciona (Confirmada, Pendiente, Completada).
+3. Haz clic en **«Aplicar Filtros»** para ver los resultados.
+4. Haz clic en **«Remover Filtros»** para limpiar todos los filtros.
+
+### 9.5. Gestionar tarifas y descuentos
+
+#### Ver tarifas
+
+1. Haz clic en **«Tarifas»** en la barra de navegación.
+2. Verás la lista de tarifas creadas. Cada tarjeta muestra:
+   - **Nombre** de la tarifa
+   - **Identificador** y **Categoría** de habitación
+   - **Descripción**
+   - **Valor final** y **Moneda**
+   - **Descuento** si aplica (texto verde): "Descuento: X MONEDA"
+   - Botón **«Editar»** para modificar
+
+#### Crear nueva tarifa
+
+1. En la página de tarifas, haz clic en **«Nueva tarifa»**.
+2. Completa el formulario:
+
+**Información de la tarifa**:
+| Campo | Descripción |
+|---|---|
+| Nombre de la tarifa | Ej. "Tarifa Flexible" |
+| Categoría de habitación | Selecciona: SENCILLA, DOBLE, TRIPLE, SUITE, DELUXE, FAMILIAR |
+| Valor por noche | Precio base en número |
+| Moneda | COP, USD, PEN, MXN, CLP, ARS |
+| Identificador | Código único, ej. "TAR-EST-001" |
+| Descripción | Breve descripción (opcional) |
+
+**Período de vigencia**:
+| Campo | Descripción |
+|---|---|
+| Fecha de inicio | Desde cuándo aplica la tarifa |
+| Fecha de finalización | Hasta cuándo aplica |
+
+**Descuentos (Opcional)**:
+1. Activa **«Agregar descuento»**.
+2. Completa:
+   - **Nombre del descuento**: Ej. "Promo verano"
+   - **Porcentaje**: Ej. 15
+   - **Activo**: Marca si está vigente
+   - **Fecha de inicio/fin**: Período del descuento
+3. Haz clic en **«Agregar a lista»** para añadirlo.
+4. Puedes agregar múltiples descuentos. Cada uno se muestra con nombre, porcentaje y estado.
+5. Puedes **eliminar** descuentos con el botón correspondiente.
+
+3. Haz clic en **«Guardar tarifa»** para crear la tarifa.
+
+#### Editar tarifa existente
+
+1. En la lista de tarifas, haz clic en **«Editar»** en la tarifa deseada.
+2. Se abrirá el mismo formulario con los datos precargados.
+3. Modifica los campos necesarios.
+4. Haz clic en **«Guardar tarifa»**.
+
+### 9.6. Facturación y reportes
+
+1. Haz clic en **«Facturación»** en la barra de navegación.
+2. Selecciona el **mes** y **año** que deseas consultar.
+3. Verás:
+
+**Resumen**:
+- **Ingreso total** del mes seleccionado.
+- "Total generado por reservas confirmadas".
+
+**Gráfico**:
+- **Facturación diaria por reservas**: gráfico de línea que muestra los ingresos día a día.
+
+**Desglose por habitación**:
+| Columna | Descripción |
+|---|---|
+| Habitación | Tipo o descripción de la habitación |
+| Reservas Confirmadas | Número de reservas en el período |
+| Ingreso total | Monto generado por esa habitación |
+| Porcentaje del total | % que representa del ingreso total |
+
+---
+
+## 10. Perfil y configuración (Móvil)
+
+### 10.1. Perfil de usuario
+
+Ve a la pestaña **«Mi Cuenta»** en el menú inferior.
+
+- **Si no has iniciado sesión**: Verás el formulario de inicio de sesión con campos de email y contraseña, y un enlace **«Regístrate»**.
+- **Si has iniciado sesión**: Verás:
+   - **Foto de perfil** (circular)
+   - **Nombre completo**
+   - Opciones: **Editar Perfil**, **Historial**
+   - **Selector de idioma**: Español / English
+   - **Cerrar Sesión**
+   - **Versión de la app** (ej. 1.5.0)
+
+### 10.2. Cambiar idioma
+
+1. En la pantalla **«Mi Cuenta»** (logueado), usa el selector de idioma.
+2. Selecciona **Español** o **English**.
+3. La interfaz se actualizará automáticamente al idioma seleccionado.
+
+### 10.3. Configuración de accesibilidad
+
+Ve a la pestaña **«Configuración»** en el menú inferior.
+
+**Modo Oscuro**:
+1. Activa el interruptor **«Modo Oscuro»**.
+2. La interfaz cambiará a una paleta de colores oscuros para reducir la fatiga visual.
+
+**Modo Daltonismo**:
+1. Toca el selector **«Modo Daltonismo»**.
+2. Selecciona el tipo:
+   - **Protanopia** (dificultad para ver rojos)
+   - **Deuteranopia** (dificultad para ver verdes)
+   - **Tritanopia** (dificultad para ver azules)
+3. Los colores de la interfaz se ajustarán para mejorar la legibilidad.
+
+**Tamaño de Texto**:
+1. Toca el selector **«Tamaño de Texto»**.
+2. Selecciona entre: 1.0x, 1.25x, 1.5x, 2.0x.
+3. El texto de la interfaz se ajustará al tamaño seleccionado.
+
+**Restaurar valores predeterminados**:
+- Toca el botón para volver a la configuración original.
+
+---
+
+## 11. Solución de problemas comunes
+
+| Problema | Posible causa | Solución |
+|---|---|---|
+| **No puedo iniciar sesión** | Credenciales incorrectas | Verifica que el email y la contraseña sean correctos. Si olvidaste la contraseña, contacta al soporte. |
+| **"Usuario o contraseña incorrectos"** | Usuario no registrado o contraseña errónea | Revisa que no tengas Bloq Mayús activado. Prueba con las cuentas de prueba de la sección 12. |
+| **No encuentro resultados de búsqueda** | La ciudad no existe o no hay disponibilidad | Verifica el nombre de la ciudad. Prueba con ciudades populares como Bogotá, Ciudad de México o Buenos Aires. |
+| **"No se encontraron hospedajes disponibles"** | Sin resultados para los filtros actuales | Amplía las fechas de búsqueda o reduce la capacidad de huéspedes. |
+| **Mi reserva no aparece** | Sesión incorrecta o reserva no confirmada | Verifica que hayas iniciado sesión con la cuenta correcta. Revisa en "Reservas" si aparece como "pendiente". |
+| **El pago no se procesa** | Problema con el proveedor externo | Verifica tu conexión a internet. Intenta con otro método de pago si está disponible. |
+| **"No hay métodos de pago disponibles"** | Sin proveedores de pago activos | Contacta al administrador del sistema. |
+| **El código QR no funciona** | Reserva no confirmada o QR inválido | Asegúrate de que la reserva esté en estado "confirmada" antes de hacer check-in. |
+| **Error al cargar la página** | Problemas de conexión o servidor | Recarga la página. Si persiste, verifica tu conexión a internet. |
+| **La app móvil no carga** | Sesión expirada o sin conexión | Verifica tu conexión. Si el token expiró, cierra sesión y vuelve a iniciar. |
+| **Hold de reserva expirado** | Pasaron más de 15 minutos desde el inicio | Inicia el proceso de reserva nuevamente desde el principio. |
+| **No veo las opciones de proveedor** | Iniciaste sesión como viajero | Debes iniciar sesión con una cuenta de tipo Alojamiento (ACCOMODATION). |
+
+---
+
+## 12. Cuentas de prueba
+
+### 12.1. Usuarios genéricos
+
+| Email | Contraseña | Rol |
+|---|---|---|
+| `usuario_prueba@gmail.com` | `usuario` | Viajero |
+| `alojamiento_prueba@gmail.com` | `alojamiento` | Alojamiento (Proveedor) |
+
+### 12.2. Usuarios multi-rol
+
+**Viajeros (TRAVELER)** — Contraseña: `12345`
+
+| Email |
+|---|
+| `usuario1@example.com` |
+| `usuario2@example.com` |
+| `usuario3@example.com` |
+| `usuario4@example.com` |
+| `usuario5@example.com` |
+| `usuario6@example.com` |
+| `usuario7@example.com` |
+| `usuario8@example.com` |
+| `usuario9@example.com` |
+| `usuario10@example.com` |
+| `usuario11@example.com` |
+| `usuario12@example.com` |
+| `usuario13@example.com` |
+| `usuario14@example.com` |
+| `usuario15@example.com` |
+| `usuario16@example.com` |
+| `usuario17@example.com` |
+| `usuario18@example.com` |
+| `usuario19@example.com` |
+| `usuario20@example.com` |
+
+**Alojamientos (ACCOMODATION)** — Contraseña: `12345`
+
+| Email |
+|---|
+| `alojamiento1@example.com` |
+| `alojamiento2@example.com` |
+| `alojamiento3@example.com` |
+| `alojamiento4@example.com` |
+| `alojamiento5@example.com` |
+| `alojamiento6@example.com` |
+| `alojamiento7@example.com` |
+| `alojamiento8@example.com` |
+| `alojamiento9@example.com` |
+| `alojamiento10@example.com` |
+| `alojamiento11@example.com` |
+
+---
+
+## 13. Preguntas frecuentes
+
+**¿Necesito crear una cuenta para buscar hospedajes?**
+No. Puedes buscar hospedajes y ver el detalle sin haber iniciado sesión. Solo necesitas una cuenta para reservar y pagar.
+
+**¿Puedo modificar una reserva después de crearla?**
+No directamente. Puedes cancelar la reserva existente y crear una nueva con los datos actualizados.
+
+**¿Cómo se aplican los descuentos?**
+Los descuentos están asociados a las tarifas de cada habitación y se aplican automáticamente al calcular el costo total. Verás el precio original tachado y el precio con descuento en la página de detalle.
+
+**¿Qué monedas aceptan?**
+TravelHub acepta 6 monedas: COP (Peso colombiano), USD (Dólar), PEN (Sol peruano), MXN (Peso mexicano), CLP (Peso chileno), ARS (Peso argentino). Puedes cambiar la moneda en el selector de la barra de navegación o en la app móvil.
+
+**¿Cómo contacto al hotel?**
+En la página de detalle del hospedaje (web y móvil) encontrarás la dirección del hotel. También puedes contactarlos a través de los datos de contacto que aparecen en la sección de información.
+
+**¿Cuánto tiempo tengo para completar el pago?**
+Tienes **15 minutos** para completar el proceso de pago desde que inicias la reserva. Pasado ese tiempo, el "hold" de disponibilidad expira y debes iniciar el proceso nuevamente.
+
+**¿Puedo usar TravelHub desde cualquier país?**
+Sí, la plataforma está disponible globalmente. Los hospedajes están ubicados en Latinoamérica, pero puedes reservar desde cualquier lugar del mundo.
+
+**¿Qué hago si el pago se procesó pero no veo mi reserva?**
+Espera unos minutos y recarga la página. Si el problema persiste, contacta al soporte con el comprobante de pago y el ID de la transacción.
+
+**¿Cómo sé que mi reserva está confirmada?**
+Una reserva confirmada aparece con estado "confirmada" en tu lista de reservas y genera un código QR para check-in. También recibirás una notificación push (app móvil) y un correo electrónico de confirmación.
+
+**¿Puedo cancelar una reserva ya pagada?**
+Sí, desde la pantalla de detalle de la reserva puedes solicitar la cancelación. La reserva pasará a estado "revocada".
+
+---
+
+© 2026 TravelHub — Universidad de los Andes — Maestría en Ingeniería de Software MISO — Proyecto Final Grupo 4
