@@ -318,18 +318,6 @@ dotnet test TravelHub.E2E --filter "FullyQualifiedName~SettingsTests"
 dotnet test TravelHub.E2E --filter "FullyQualifiedName~SettingsTests.SettingsPage_DisplaysAllControls"
 ```
 
-#### Cobertura de Pruebas E2E
-
-Las pruebas E2E se organizan en cuatro suites funcionales:
-
-| Suite | Cantidad | Estado | Funcionalidades |
-|-------|----------|--------|-----------------|
-| **SettingsTests** | 5 | Funcional | Modo oscuro, tamaño de texto, daltonismo, restaurar predeterminados |
-| **SearchFlowTests** | 4 | Funcional | Búsqueda con parámetros, resultados, selección de propiedad |
-| **BookingFlowTests** | 3 | Funcional | Flujo de reserva, resumen, confirmación |
-| **AuthFlowTests** | 5 | Fucional | Login, registro, validación de credenciales, navegación |
-| **TOTAL** | **17** | - | - |
-
 #### Estructura del Proyecto E2E
 
 ```
@@ -371,7 +359,7 @@ TravelHub.E2E/
 - Logs en consola para trazabilidad de ejecución
 - Aislamiento y reproducibilidad de cada prueba
 
-#### Evidencia de Ejecución de pruebas
+#### Evidencias - Search flow
 
 <img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184432" src="https://github.com/user-attachments/assets/b10bfad9-0074-4081-9481-b72b5162e94f" />
 
