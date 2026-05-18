@@ -330,23 +330,6 @@ Las pruebas E2E se organizan en cuatro suites funcionales:
 | **AuthFlowTests** | 5 | Fucional | Login, registro, validación de credenciales, navegación |
 | **TOTAL** | **17** | - | - |
 
-#### Estado Actual de Ejecución
-
-- **Pruebas Diseñadas**: 17
-- **Pruebas Funcionales**: 5 (SettingsTests)
-- **Pruebas en Desarrollo**: 12 (AuthFlow, SearchFlow, BookingFlow) 
-
-Las pruebas de SettingsTests están completamente operativas y se ejecutan exitosamente, validando la accesibilidad y configuración de la aplicación.
-
-#### Estrategia Incremental de Ejecución
-
-Se implementa una estrategia incremental para garantizar la estabilidad y calidad:
-
-1. **Una Suite Activa**: Solo una suite de pruebas se ejecuta en cada momento
-2. **Validación Completa**: Se requiere que todas las pruebas de la suite pasen antes de activar la siguiente
-3. **Control mediante Skip**: Utiliza atributos `[Fact(Skip="...")]` de xUnit para desactivar suites no preparadas
-4. **Progresión Ordenada**: SettingsTests → SearchFlowTests → BookingFlowTests → AuthFlowTests
-
 #### Estructura del Proyecto E2E
 
 ```
@@ -391,6 +374,16 @@ TravelHub.E2E/
 #### Evidencia de Ejecución de pruebas
 
 <img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184432" src="https://github.com/user-attachments/assets/b10bfad9-0074-4081-9481-b72b5162e94f" />
+
+#### Evidencias - Settigs flow
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-05-17 at 20 02 28 (3)" src="https://github.com/user-attachments/assets/36fa941d-5105-4cd2-84a7-630a749ec335" />
+
+#### Evidencias - Auth flow
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-05-17 at 20 02 28 (1)" src="https://github.com/user-attachments/assets/94deb5e4-68f4-49c1-8641-7d39656253c6" />
+
+
 
 ---
 
