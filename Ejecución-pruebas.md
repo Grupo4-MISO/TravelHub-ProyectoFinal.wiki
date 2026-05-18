@@ -361,16 +361,15 @@ TravelHub.E2E/
 
 #### Evidencias - Search flow
 
-<img width="1920" height="1080" alt="Captura de pantalla 2026-05-10 184432" src="https://github.com/user-attachments/assets/b10bfad9-0074-4081-9481-b72b5162e94f" />
+<img width="1600" height="900" alt="imagen" src="https://github.com/user-attachments/assets/260b9783-10fc-4e06-91d9-4592be5c3749" />
 
-#### Evidencias - Settigs flow
+#### Evidencias - Settings flow
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-05-17 at 20 02 28 (3)" src="https://github.com/user-attachments/assets/36fa941d-5105-4cd2-84a7-630a749ec335" />
 
 #### Evidencias - Auth flow
 
 <img width="1600" height="900" alt="WhatsApp Image 2026-05-17 at 20 02 28 (1)" src="https://github.com/user-attachments/assets/94deb5e4-68f4-49c1-8641-7d39656253c6" />
-
 
 
 ---
